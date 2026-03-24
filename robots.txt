@@ -1,0 +1,39 @@
+# PRISMADOT Technologies - robots.txt
+# Allow search engines to crawl all public pages
+
+User-agent: *
+Allow: /
+Allow: /index.php
+Allow: /blog.php
+Allow: /images/thank-you.php
+Disallow: /admin/
+Disallow: /private/
+Disallow: /uploads/
+Disallow: /config/
+Disallow: /.*\.php$
+Disallow: /*?*
+Disallow: /*search*
+Disallow: /*cart*
+
+# Specific rules for Google
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+# Specific rules for Bing
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+# Block scraper bots
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+# Sitemap location
+Sitemap: https://prismadot.com/sitemap.xml

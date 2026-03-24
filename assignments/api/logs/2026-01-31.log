@@ -1,0 +1,22 @@
+[2026-01-31 07:35:19] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-31 07:35:19] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-31 07:35:19] ERROR: JWT verification failed: Token expired 
+[2026-01-31 07:35:58] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-31 07:35:58] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-31 07:35:58] ERROR: JWT verification failed: Token expired 
+[2026-01-31 08:40:03] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-31 08:40:03] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-31 08:40:03] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-31 08:40:03] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-31 08:40:03] ERROR: JWT verification failed: Token expired 
+[2026-01-31 08:40:03] ERROR: JWT verification failed: Token expired 
+[2026-01-31 08:40:21] INFO: Request: POST /api/auth/login 
+[2026-01-31 08:40:21] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-31 08:40:21] INFO: User logged in: sankeshamore1417@gmail.com 
+[2026-01-31 08:40:22] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-31 08:40:22] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-31 08:40:22] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-31 08:40:22] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-31 08:40:22] INFO: getAllSubmissions for user 4361868d-8e8f-475b-be72-082423284ee4 (role: student): found 2 submissions 
+[2026-01-31 08:40:35] INFO: Request: GET /api/files/ea819e7e-db4b-419c-9012-c58ee9950cf9 
+[2026-01-31 08:40:35] INFO: Parsed path: '/api/files/ea819e7e-db4b-419c-9012-c58ee9950cf9' from REQUEST_URI: '/api/files/ea819e7e-db4b-419c-9012-c58ee9950cf9' 

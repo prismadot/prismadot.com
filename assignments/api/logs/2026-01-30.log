@@ -1,0 +1,67 @@
+[2026-01-30 04:25:11] INFO: Request: POST /api/auth/login 
+[2026-01-30 04:25:11] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-30 04:25:11] ERROR: Login failed: Invalid credentials 
+[2026-01-30 04:25:16] INFO: Request: POST /api/auth/login 
+[2026-01-30 04:25:16] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-30 04:25:16] INFO: User logged in: admin@prismadot.com 
+[2026-01-30 04:25:16] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-30 04:25:16] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-30 04:25:16] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-30 04:25:16] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-30 04:25:16] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 34 submissions 
+[2026-01-30 04:25:16] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-30 04:25:16] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-30 04:25:52] INFO: Request: GET /api/files/b455e5b3-1a59-4aee-b4b3-7624e82fe57f 
+[2026-01-30 04:25:52] INFO: Parsed path: '/api/files/b455e5b3-1a59-4aee-b4b3-7624e82fe57f' from REQUEST_URI: '/api/files/b455e5b3-1a59-4aee-b4b3-7624e82fe57f' 
+[2026-01-30 04:26:09] INFO: Request: PUT /api/submissions/816716d3-3181-4e7c-82d2-5bc9d7923de2/status 
+[2026-01-30 04:26:09] INFO: Parsed path: '/api/submissions/816716d3-3181-4e7c-82d2-5bc9d7923de2/status' from REQUEST_URI: '/api/submissions/816716d3-3181-4e7c-82d2-5bc9d7923de2/status' 
+[2026-01-30 04:26:09] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-30 04:26:09] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-30 04:26:09] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-30 04:26:09] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-30 04:26:09] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-30 04:26:09] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-30 04:26:09] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 34 submissions 
+[2026-01-30 09:31:10] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-30 09:31:10] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-30 09:31:10] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-30 09:31:10] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-30 09:31:10] INFO: getAllSubmissions for user 8fc87c80-d3ac-44ac-bb62-4a2f1a6d42df (role: student): found 2 submissions 
+[2026-01-30 09:31:29] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-30 09:31:29] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-30 09:31:29] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-30 09:31:29] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-30 09:31:29] INFO: getAllSubmissions for user 8fc87c80-d3ac-44ac-bb62-4a2f1a6d42df (role: student): found 2 submissions 
+[2026-01-30 09:31:34] INFO: Request: GET /api/files/ea819e7e-db4b-419c-9012-c58ee9950cf9 
+[2026-01-30 09:31:34] INFO: Parsed path: '/api/files/ea819e7e-db4b-419c-9012-c58ee9950cf9' from REQUEST_URI: '/api/files/ea819e7e-db4b-419c-9012-c58ee9950cf9' 
+[2026-01-30 09:32:30] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-30 09:32:30] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-30 09:32:30] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-30 09:32:30] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-30 09:32:30] INFO: getAllSubmissions for user 8fc87c80-d3ac-44ac-bb62-4a2f1a6d42df (role: student): found 2 submissions 
+[2026-01-30 09:33:07] INFO: Request: POST /api/auth/login 
+[2026-01-30 09:33:07] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-30 09:33:07] INFO: User logged in: anjalitarate894@gmail.com 
+[2026-01-30 09:33:07] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-30 09:33:07] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-30 09:33:07] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-30 09:33:07] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-30 09:33:07] INFO: getAllSubmissions for user 8fc87c80-d3ac-44ac-bb62-4a2f1a6d42df (role: student): found 2 submissions 
+[2026-01-30 11:31:10] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-30 11:31:10] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-30 11:31:44] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-30 11:31:44] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-30 11:31:44] INFO: getAllSubmissions for user 21fce8a5-35cf-4e09-b913-5425219013cf (role: student): found 2 submissions 
+[2026-01-30 11:32:28] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-30 11:32:28] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-30 11:32:28] INFO: getAllSubmissions for user 21fce8a5-35cf-4e09-b913-5425219013cf (role: student): found 2 submissions 
+[2026-01-30 11:32:28] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-30 11:32:28] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-30 11:47:00] INFO: Request: GET /api/files/ea819e7e-db4b-419c-9012-c58ee9950cf9 
+[2026-01-30 11:47:00] INFO: Parsed path: '/api/files/ea819e7e-db4b-419c-9012-c58ee9950cf9' from REQUEST_URI: '/api/files/ea819e7e-db4b-419c-9012-c58ee9950cf9' 
+[2026-01-30 13:02:27] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-30 13:02:27] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-30 13:02:27] ERROR: JWT verification failed: Token expired 
+[2026-01-30 13:02:58] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-30 13:02:58] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-30 13:02:58] ERROR: JWT verification failed: Token expired 

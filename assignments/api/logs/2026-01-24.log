@@ -1,0 +1,17 @@
+[2026-01-24 03:52:16] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-24 03:52:16] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-24 03:52:16] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-24 03:52:16] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-24 03:52:44] INFO: Request: POST /api/auth/login 
+[2026-01-24 03:52:44] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-24 03:52:44] INFO: User logged in: admin@prismadot.com 
+[2026-01-24 03:52:44] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-24 03:52:44] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-24 03:52:44] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-24 03:52:44] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-24 03:52:54] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-24 03:52:54] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-24 03:52:54] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 5 submissions 
+[2026-01-24 03:52:54] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-24 03:52:54] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-24 03:52:54] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 5 submissions 

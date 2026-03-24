@@ -1,0 +1,2230 @@
+[2026-01-23 06:42:58] INFO: Request: GET /api/health 
+[2026-01-23 06:42:58] ERROR: Exception: Class "App\Controllers\HealthController" not found 
+[2026-01-23 06:45:05] INFO: Request: GET /api/health 
+[2026-01-23 06:45:05] ERROR: Exception: Class "App\Controllers\HealthController" not found 
+[2026-01-23 06:45:35] INFO: Request: GET /api/health 
+[2026-01-23 06:45:35] ERROR: Exception: Class "App\Controllers\HealthController" not found 
+[2026-01-23 06:46:05] INFO: Request: GET /api/health 
+[2026-01-23 06:46:14] INFO: Request: GET /api/health 
+[2026-01-23 06:46:44] INFO: Request: GET /api/health 
+[2026-01-23 06:47:00] INFO: Request: POST /api/auth/login 
+[2026-01-23 06:47:00] ERROR: Login failed: Invalid credentials 
+[2026-01-23 06:47:24] INFO: Request: GET /api/auth/login 
+[2026-01-23 06:47:25] INFO: Request: GET /api/health 
+[2026-01-23 06:47:55] INFO: Request: GET /api/health 
+[2026-01-23 06:48:26] INFO: Request: GET /api/health 
+[2026-01-23 06:48:56] INFO: Request: GET /api/health 
+[2026-01-23 06:49:26] INFO: Request: GET /api/health 
+[2026-01-23 06:49:36] INFO: Request: POST /api/auth/login 
+[2026-01-23 06:49:36] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 06:49:36] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 06:49:37] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 06:49:37] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 06:49:56] INFO: Request: GET /api/health 
+[2026-01-23 06:50:00] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 06:50:00] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 06:50:00] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 06:50:26] INFO: Request: GET /api/health 
+[2026-01-23 06:50:57] INFO: Request: GET /api/health 
+[2026-01-23 06:51:27] INFO: Request: GET /api/health 
+[2026-01-23 06:51:57] INFO: Request: GET /api/health 
+[2026-01-23 06:52:34] INFO: Request: GET /api/health 
+[2026-01-23 06:53:04] INFO: Request: GET /api/health 
+[2026-01-23 06:53:34] INFO: Request: GET /api/health 
+[2026-01-23 06:54:04] INFO: Request: GET /api/health 
+[2026-01-23 06:54:34] INFO: Request: GET /api/health 
+[2026-01-23 06:54:45] INFO: Request: POST /api/assignments 
+[2026-01-23 06:54:45] ERROR: Create assignment failed: SQLSTATE[22007]: Invalid datetime format: 1292 Incorrect datetime value: '2026-01-24T06:54:00.000Z' for column 'deadline' at row 1 
+[2026-01-23 06:55:05] INFO: Request: GET /api/health 
+[2026-01-23 06:55:35] INFO: Request: GET /api/health 
+[2026-01-23 06:56:05] INFO: Request: GET /api/health 
+[2026-01-23 06:56:35] INFO: Request: GET /api/health 
+[2026-01-23 06:57:06] INFO: Request: GET /api/health 
+[2026-01-23 06:57:36] INFO: Request: GET /api/health 
+[2026-01-23 06:58:06] INFO: Request: GET /api/health 
+[2026-01-23 06:58:36] INFO: Request: GET /api/health 
+[2026-01-23 06:59:07] INFO: Request: GET /api/health 
+[2026-01-23 06:59:37] INFO: Request: GET /api/health 
+[2026-01-23 07:00:07] INFO: Request: GET /api/health 
+[2026-01-23 07:00:37] INFO: Request: GET /api/health 
+[2026-01-23 07:00:48] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:00:48] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:00:48] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:00:48] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:00:48] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:00:48] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:01:08] INFO: Request: GET /api/health 
+[2026-01-23 07:01:13] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:01:14] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:01:14] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:01:38] INFO: Request: GET /api/health 
+[2026-01-23 07:02:08] INFO: Request: GET /api/health 
+[2026-01-23 07:02:38] INFO: Request: GET /api/health 
+[2026-01-23 07:10:42] INFO: Request: GET /api/health 
+[2026-01-23 07:11:00] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:11:01] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:11:01] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:11:01] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:11:01] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:11:01] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:11:12] INFO: Request: GET /api/health 
+[2026-01-23 07:11:42] INFO: Request: GET /api/health 
+[2026-01-23 07:12:12] INFO: Request: GET /api/health 
+[2026-01-23 07:12:42] INFO: Request: GET /api/health 
+[2026-01-23 07:13:13] INFO: Request: GET /api/health 
+[2026-01-23 07:13:43] INFO: Request: GET /api/health 
+[2026-01-23 07:14:13] INFO: Request: GET /api/health 
+[2026-01-23 07:14:43] INFO: Request: GET /api/health 
+[2026-01-23 07:15:13] INFO: Request: GET /api/health 
+[2026-01-23 07:15:43] INFO: Request: GET /api/health 
+[2026-01-23 07:15:53] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:15:53] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:15:53] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:15:53] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:15:53] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:15:53] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:16:14] INFO: Request: GET /api/health 
+[2026-01-23 07:16:14] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:16:14] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:16:14] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:16:44] INFO: Request: GET /api/health 
+[2026-01-23 07:17:14] INFO: Request: GET /api/health 
+[2026-01-23 07:17:43] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:17:44] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:17:44] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:17:44] INFO: Request: GET /api/health 
+[2026-01-23 07:18:15] INFO: Request: GET /api/health 
+[2026-01-23 07:18:45] INFO: Request: GET /api/health 
+[2026-01-23 07:19:15] INFO: Request: GET /api/health 
+[2026-01-23 07:19:45] INFO: Request: GET /api/health 
+[2026-01-23 07:20:15] INFO: Request: GET /api/health 
+[2026-01-23 07:20:46] INFO: Request: GET /api/health 
+[2026-01-23 07:21:16] INFO: Request: GET /api/health 
+[2026-01-23 07:21:46] INFO: Request: GET /api/health 
+[2026-01-23 07:22:16] INFO: Request: GET /api/health 
+[2026-01-23 07:22:46] INFO: Request: GET /api/health 
+[2026-01-23 07:23:16] INFO: Request: GET /api/health 
+[2026-01-23 07:23:47] INFO: Request: GET /api/health 
+[2026-01-23 07:24:17] INFO: Request: GET /api/health 
+[2026-01-23 07:24:47] INFO: Request: GET /api/health 
+[2026-01-23 07:25:20] INFO: Request: GET /api/health 
+[2026-01-23 07:25:45] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:25:45] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:25:45] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:25:45] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:25:45] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:25:45] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:25:50] INFO: Request: GET /api/health 
+[2026-01-23 07:26:17] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:26:17] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:26:17] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:26:20] INFO: Request: GET /api/health 
+[2026-01-23 07:26:47] INFO: Request: POST /api/files/upload 
+[2026-01-23 07:26:47] ERROR: Exception: Undefined constant "App\Services\ALLOWED_FILE_TYPES" 
+[2026-01-23 07:26:50] INFO: Request: GET /api/health 
+[2026-01-23 07:27:20] INFO: Request: GET /api/health 
+[2026-01-23 07:27:50] INFO: Request: GET /api/health 
+[2026-01-23 07:28:20] INFO: Request: GET /api/health 
+[2026-01-23 07:28:45] INFO: Request: GET /api/health 
+[2026-01-23 07:28:51] INFO: Request: GET /api/health 
+[2026-01-23 07:28:59] INFO: Request: POST /api/auth/register 
+[2026-01-23 07:28:59] INFO: User registered: test.student@example.com 
+[2026-01-23 07:29:06] INFO: Request: GET /api/users?page=1&pageSize=100 
+[2026-01-23 07:29:06] ERROR: JWT verification failed: Invalid token signature 
+[2026-01-23 07:29:21] INFO: Request: GET /api/health 
+[2026-01-23 07:29:22] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:29:22] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:29:22] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:29:22] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:29:22] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:29:22] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:29:40] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:29:40] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:29:41] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:29:51] INFO: Request: GET /api/health 
+[2026-01-23 07:30:21] INFO: Request: GET /api/health 
+[2026-01-23 07:30:27] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:30:27] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:30:27] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:30:27] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:30:27] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:30:27] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:30:48] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:30:48] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:30:48] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:30:51] INFO: Request: GET /api/health 
+[2026-01-23 07:31:21] INFO: Request: GET /api/health 
+[2026-01-23 07:31:51] INFO: Request: GET /api/health 
+[2026-01-23 07:32:22] INFO: Request: GET /api/health 
+[2026-01-23 07:32:52] INFO: Request: GET /api/health 
+[2026-01-23 07:32:54] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:32:54] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:32:54] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:32:54] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:32:54] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:32:54] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:33:22] INFO: Request: GET /api/health 
+[2026-01-23 07:33:23] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:33:23] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:33:23] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:33:52] INFO: Request: GET /api/health 
+[2026-01-23 07:34:10] INFO: Request: POST /api/assignments 
+[2026-01-23 07:34:10] ERROR: Create assignment failed: SQLSTATE[22007]: Invalid datetime format: 1292 Incorrect datetime value: '2026-01-24T07:34:00.000Z' for column 'deadline' at row 1 
+[2026-01-23 07:34:22] INFO: Request: GET /api/health 
+[2026-01-23 07:34:52] INFO: Request: GET /api/health 
+[2026-01-23 07:35:22] INFO: Request: GET /api/health 
+[2026-01-23 07:35:42] INFO: Request: POST /api/auth/login 
+[2026-01-23 07:35:42] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 07:35:42] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:35:42] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:35:42] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:35:52] INFO: Request: GET /api/health 
+[2026-01-23 07:35:59] INFO: Request: POST /api/auth/register 
+[2026-01-23 07:35:59] INFO: User registered: test109898@gmail.com 
+[2026-01-23 07:35:59] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:35:59] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:35:59] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:36:23] INFO: Request: GET /api/health 
+[2026-01-23 07:36:53] INFO: Request: GET /api/health 
+[2026-01-23 07:37:09] INFO: Request: POST /api/auth/register 
+[2026-01-23 07:37:09] INFO: User registered: nilesh@gmail.com 
+[2026-01-23 07:37:23] INFO: Request: GET /api/health 
+[2026-01-23 07:37:32] INFO: Request: POST /api/files/upload 
+[2026-01-23 07:37:32] ERROR: Exception: Undefined constant "App\Services\ALLOWED_FILE_TYPES" 
+[2026-01-23 07:37:36] INFO: Request: POST /api/files/upload 
+[2026-01-23 07:37:36] ERROR: Exception: Undefined constant "App\Services\ALLOWED_FILE_TYPES" 
+[2026-01-23 07:37:42] INFO: Request: POST /api/files/upload 
+[2026-01-23 07:37:42] ERROR: Exception: Undefined constant "App\Services\ALLOWED_FILE_TYPES" 
+[2026-01-23 07:37:53] INFO: Request: GET /api/health 
+[2026-01-23 07:38:23] INFO: Request: GET /api/health 
+[2026-01-23 07:38:53] INFO: Request: GET /api/health 
+[2026-01-23 07:39:23] INFO: Request: GET /api/health 
+[2026-01-23 07:39:53] INFO: Request: GET /api/health 
+[2026-01-23 07:40:05] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:40:05] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:40:05] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:40:05] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:40:05] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:40:05] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:40:18] INFO: Request: POST /api/files/upload 
+[2026-01-23 07:40:18] INFO: File uploaded: STANDUP.jpg (1).jpeg -> a0fff04f-06a7-4933-8bfa-f968b7cae34a.jpeg 
+[2026-01-23 07:40:18] INFO: Request: POST /api/assignments 
+[2026-01-23 07:40:18] ERROR: Create assignment failed: SQLSTATE[22007]: Invalid datetime format: 1292 Incorrect datetime value: '2026-01-24T07:40:00.000Z' for column 'deadline' at row 1 
+[2026-01-23 07:40:24] INFO: Request: GET /api/health 
+[2026-01-23 07:40:25] INFO: Request: POST /api/files/upload 
+[2026-01-23 07:40:25] INFO: File uploaded: STANDUP.jpg (1).jpeg -> 5fa25ff0-1ff2-493f-8f5c-fa74703c0322.jpeg 
+[2026-01-23 07:40:25] INFO: Request: POST /api/assignments 
+[2026-01-23 07:40:25] ERROR: Create assignment failed: SQLSTATE[22007]: Invalid datetime format: 1292 Incorrect datetime value: '2026-01-24T07:40:00.000Z' for column 'deadline' at row 1 
+[2026-01-23 07:40:54] INFO: Request: GET /api/health 
+[2026-01-23 07:41:24] INFO: Request: GET /api/health 
+[2026-01-23 07:41:29] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:41:29] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:41:29] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:41:29] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:41:29] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:41:29] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:41:41] INFO: Request: POST /api/files/upload 
+[2026-01-23 07:41:41] INFO: File uploaded: OFFSITE SPECIALISTS.jpg.jpeg -> 9e35c087-e8a4-48e4-a6fe-e7d2bff7c1a1.jpeg 
+[2026-01-23 07:41:41] INFO: Request: POST /api/assignments 
+[2026-01-23 07:41:41] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:41:42] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:41:42] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:41:54] INFO: Request: GET /api/health 
+[2026-01-23 07:42:08] INFO: Request: POST /api/auth/login 
+[2026-01-23 07:42:08] INFO: User logged in: test109898@gmail.com 
+[2026-01-23 07:42:09] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:42:09] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:42:09] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:42:24] INFO: Request: GET /api/health 
+[2026-01-23 07:42:54] INFO: Request: GET /api/health 
+[2026-01-23 07:43:24] INFO: Request: GET /api/health 
+[2026-01-23 07:43:54] INFO: Request: GET /api/health 
+[2026-01-23 07:44:25] INFO: Request: GET /api/health 
+[2026-01-23 07:44:27] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:44:27] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:44:27] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:44:27] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:44:27] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:44:27] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:44:36] INFO: Request: POST /api/auth/login 
+[2026-01-23 07:44:36] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 07:44:36] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:44:36] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:44:36] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:44:51] INFO: Request: POST /api/assignments 
+[2026-01-23 07:44:51] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:44:51] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:44:51] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:44:55] INFO: Request: GET /api/health 
+[2026-01-23 07:45:11] INFO: Request: POST /api/auth/login 
+[2026-01-23 07:45:11] INFO: User logged in: test109898@gmail.com 
+[2026-01-23 07:45:11] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:45:11] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:45:11] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:45:25] INFO: Request: GET /api/health 
+[2026-01-23 07:45:55] INFO: Request: GET /api/health 
+[2026-01-23 07:46:10] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:46:10] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:46:10] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:46:10] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:46:10] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:46:10] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:46:25] INFO: Request: GET /api/health 
+[2026-01-23 07:46:25] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:46:25] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:46:25] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:46:26] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:46:26] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:46:26] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:46:47] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:46:48] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:46:48] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:46:48] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:46:48] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:46:48] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:46:50] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:46:51] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:46:51] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:46:51] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:46:51] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:46:51] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:46:55] INFO: Request: GET /api/health 
+[2026-01-23 07:47:02] INFO: Request: POST /api/auth/login 
+[2026-01-23 07:47:02] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 07:47:02] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:47:02] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:47:02] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:47:25] INFO: Request: GET /api/health 
+[2026-01-23 07:47:37] INFO: Request: POST /api/auth/login 
+[2026-01-23 07:47:37] INFO: User logged in: test109898@gmail.com 
+[2026-01-23 07:47:37] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:47:37] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:47:37] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:47:51] INFO: Request: POST /api/auth/login 
+[2026-01-23 07:47:51] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 07:47:51] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:47:51] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:47:51] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:47:55] INFO: Request: GET /api/health 
+[2026-01-23 07:48:10] INFO: Request: POST /api/auth/register 
+[2026-01-23 07:48:10] INFO: User registered: test123@gmail.com 
+[2026-01-23 07:48:10] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:48:10] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:48:10] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:48:23] INFO: Request: POST /api/auth/login 
+[2026-01-23 07:48:23] INFO: User logged in: test123@gmail.com 
+[2026-01-23 07:48:23] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:48:23] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:48:23] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:48:26] INFO: Request: GET /api/health 
+[2026-01-23 07:48:36] INFO: Request: POST /api/auth/login 
+[2026-01-23 07:48:36] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 07:48:36] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:48:36] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:48:36] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:48:56] INFO: Request: GET /api/health 
+[2026-01-23 07:49:02] INFO: Request: POST /api/files/upload 
+[2026-01-23 07:49:02] INFO: File uploaded: team building.jpg.jpeg -> f1c95ee2-cda8-49ce-9c45-8d6e135e0b2c.jpeg 
+[2026-01-23 07:49:02] INFO: Request: POST /api/assignments 
+[2026-01-23 07:49:02] INFO: Creating assignment: test test with 3 students 
+[2026-01-23 07:49:02] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:49:02] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:49:02] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:49:26] INFO: Request: GET /api/health 
+[2026-01-23 07:49:35] INFO: Request: POST /api/auth/login 
+[2026-01-23 07:49:35] INFO: User logged in: test123@gmail.com 
+[2026-01-23 07:49:35] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:49:35] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:49:35] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:49:56] INFO: Request: GET /api/health 
+[2026-01-23 07:50:26] INFO: Request: GET /api/health 
+[2026-01-23 07:50:56] INFO: Request: GET /api/health 
+[2026-01-23 07:51:26] INFO: Request: GET /api/health 
+[2026-01-23 07:51:56] INFO: Request: GET /api/health 
+[2026-01-23 07:52:27] INFO: Request: GET /api/health 
+[2026-01-23 07:52:57] INFO: Request: GET /api/health 
+[2026-01-23 07:53:27] INFO: Request: GET /api/health 
+[2026-01-23 07:53:57] INFO: Request: GET /api/health 
+[2026-01-23 07:54:27] INFO: Request: GET /api/health 
+[2026-01-23 07:54:57] INFO: Request: GET /api/health 
+[2026-01-23 07:55:27] INFO: Request: GET /api/health 
+[2026-01-23 07:55:57] INFO: Request: GET /api/health 
+[2026-01-23 07:56:28] INFO: Request: GET /api/health 
+[2026-01-23 07:56:58] INFO: Request: GET /api/health 
+[2026-01-23 07:57:28] INFO: Request: GET /api/health 
+[2026-01-23 07:57:58] INFO: Request: GET /api/health 
+[2026-01-23 07:58:28] INFO: Request: GET /api/health 
+[2026-01-23 07:58:51] INFO: Request: POST /api/auth/login 
+[2026-01-23 07:58:51] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 07:58:51] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:58:51] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:58:51] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:58:58] INFO: Request: GET /api/health 
+[2026-01-23 07:59:12] INFO: Request: POST /api/files/upload 
+[2026-01-23 07:59:12] INFO: File uploaded: motivational speakers.jpg.jpeg -> 8b3ccd87-7c52-4740-a3c3-057fadf7a0ff.jpeg 
+[2026-01-23 07:59:12] INFO: Request: POST /api/assignments 
+[2026-01-23 07:59:12] INFO: Creating assignment: sdfsghjhkj with 3 students 
+[2026-01-23 07:59:12] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:59:12] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:59:12] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:59:26] INFO: Request: POST /api/auth/login 
+[2026-01-23 07:59:27] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 07:59:27] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:59:27] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:59:27] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:59:28] INFO: Request: GET /api/health 
+[2026-01-23 07:59:42] INFO: Request: POST /api/auth/login 
+[2026-01-23 07:59:43] INFO: User logged in: test123@gmail.com 
+[2026-01-23 07:59:43] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 07:59:43] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 07:59:43] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 07:59:59] INFO: Request: GET /api/health 
+[2026-01-23 08:00:29] INFO: Request: GET /api/health 
+[2026-01-23 08:00:59] INFO: Request: GET /api/health 
+[2026-01-23 08:01:29] INFO: Request: GET /api/health 
+[2026-01-23 08:01:59] INFO: Request: GET /api/health 
+[2026-01-23 08:02:29] INFO: Request: GET /api/health 
+[2026-01-23 08:02:59] INFO: Request: GET /api/health 
+[2026-01-23 08:03:30] INFO: Request: GET /api/health 
+[2026-01-23 08:04:00] INFO: Request: GET /api/health 
+[2026-01-23 08:04:07] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 08:04:07] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 08:04:07] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 08:04:07] INFO: getAllSubmissions for user 57830900-66c6-46a2-9a5c-5551354979b3 (role: student): found 2 submissions 
+[2026-01-23 08:04:07] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 08:04:07] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 08:04:07] INFO: getAllSubmissions for user 57830900-66c6-46a2-9a5c-5551354979b3 (role: student): found 2 submissions 
+[2026-01-23 08:04:07] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 08:04:09] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 08:04:09] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 08:04:09] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 08:04:09] INFO: getAllSubmissions for user 57830900-66c6-46a2-9a5c-5551354979b3 (role: student): found 2 submissions 
+[2026-01-23 08:04:09] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 08:04:09] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 08:04:09] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 08:04:09] INFO: getAllSubmissions for user 57830900-66c6-46a2-9a5c-5551354979b3 (role: student): found 2 submissions 
+[2026-01-23 08:04:10] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 08:04:10] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 08:04:10] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 08:04:10] INFO: getAllSubmissions for user 57830900-66c6-46a2-9a5c-5551354979b3 (role: student): found 2 submissions 
+[2026-01-23 08:04:10] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 08:04:10] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 08:04:10] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 08:04:10] INFO: getAllSubmissions for user 57830900-66c6-46a2-9a5c-5551354979b3 (role: student): found 2 submissions 
+[2026-01-23 08:04:10] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 08:04:11] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 08:04:11] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 08:04:11] INFO: getAllSubmissions for user 57830900-66c6-46a2-9a5c-5551354979b3 (role: student): found 2 submissions 
+[2026-01-23 08:04:11] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 08:04:11] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 08:04:11] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 08:04:11] INFO: getAllSubmissions for user 57830900-66c6-46a2-9a5c-5551354979b3 (role: student): found 2 submissions 
+[2026-01-23 08:04:11] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 08:04:11] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 08:04:11] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 08:04:11] INFO: getAllSubmissions for user 57830900-66c6-46a2-9a5c-5551354979b3 (role: student): found 2 submissions 
+[2026-01-23 08:04:11] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 08:04:11] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 08:04:11] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 08:04:11] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 08:04:11] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 08:04:11] INFO: getAllSubmissions for user 57830900-66c6-46a2-9a5c-5551354979b3 (role: student): found 2 submissions 
+[2026-01-23 08:04:11] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 08:04:11] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 08:04:11] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 08:04:11] INFO: getAllSubmissions for user 57830900-66c6-46a2-9a5c-5551354979b3 (role: student): found 2 submissions 
+[2026-01-23 08:04:20] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 08:04:20] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 08:04:20] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 08:04:20] INFO: getAllSubmissions for user 57830900-66c6-46a2-9a5c-5551354979b3 (role: student): found 2 submissions 
+[2026-01-23 08:04:20] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 08:04:20] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 08:04:20] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 08:04:20] INFO: getAllSubmissions for user 57830900-66c6-46a2-9a5c-5551354979b3 (role: student): found 2 submissions 
+[2026-01-23 08:04:30] INFO: Request: GET /api/health 
+[2026-01-23 08:04:34] INFO: Request: POST /api/auth/login 
+[2026-01-23 08:04:34] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 08:04:34] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 08:04:34] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 08:04:34] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 08:04:34] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 10 submissions 
+[2026-01-23 08:04:47] INFO: Request: POST /api/auth/login 
+[2026-01-23 08:04:47] INFO: User logged in: test123@gmail.com 
+[2026-01-23 08:04:47] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 08:04:47] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 08:04:47] INFO: getAllSubmissions for user 57830900-66c6-46a2-9a5c-5551354979b3 (role: student): found 2 submissions 
+[2026-01-23 08:04:47] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 08:05:00] INFO: Request: GET /api/health 
+[2026-01-23 08:05:30] INFO: Request: GET /api/health 
+[2026-01-23 08:06:00] INFO: Request: GET /api/health 
+[2026-01-23 08:06:30] INFO: Request: GET /api/health 
+[2026-01-23 08:07:00] INFO: Request: GET /api/health 
+[2026-01-23 08:07:12] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 08:07:12] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 08:07:12] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 08:07:12] INFO: getAllSubmissions for user 57830900-66c6-46a2-9a5c-5551354979b3 (role: student): found 2 submissions 
+[2026-01-23 08:07:12] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 08:07:13] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 08:07:13] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 08:07:13] INFO: getAllSubmissions for user 57830900-66c6-46a2-9a5c-5551354979b3 (role: student): found 2 submissions 
+[2026-01-23 08:07:31] INFO: Request: GET /api/health 
+[2026-01-23 08:07:34] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 08:07:34] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 08:07:34] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 08:07:34] INFO: getAllSubmissions for user 57830900-66c6-46a2-9a5c-5551354979b3 (role: student): found 2 submissions 
+[2026-01-23 08:07:34] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 08:07:34] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 08:07:35] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 08:07:35] INFO: getAllSubmissions for user 57830900-66c6-46a2-9a5c-5551354979b3 (role: student): found 2 submissions 
+[2026-01-23 08:07:44] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 08:07:44] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 08:07:44] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 08:07:44] INFO: getAllSubmissions for user 57830900-66c6-46a2-9a5c-5551354979b3 (role: student): found 2 submissions 
+[2026-01-23 08:07:44] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 08:07:44] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 08:07:44] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 08:07:44] INFO: getAllSubmissions for user 57830900-66c6-46a2-9a5c-5551354979b3 (role: student): found 2 submissions 
+[2026-01-23 08:08:01] INFO: Request: GET /api/health 
+[2026-01-23 08:08:31] INFO: Request: GET /api/health 
+[2026-01-23 08:08:42] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 08:08:42] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 08:08:43] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 08:08:43] INFO: getAllSubmissions for user 57830900-66c6-46a2-9a5c-5551354979b3 (role: student): found 2 submissions 
+[2026-01-23 08:08:43] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 08:08:43] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 08:08:43] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 08:08:43] INFO: getAllSubmissions for user 57830900-66c6-46a2-9a5c-5551354979b3 (role: student): found 2 submissions 
+[2026-01-23 08:09:01] INFO: Request: GET /api/health 
+[2026-01-23 08:09:02] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 08:09:02] INFO: getAllSubmissions for user 57830900-66c6-46a2-9a5c-5551354979b3 (role: student): found 2 submissions 
+[2026-01-23 08:09:02] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 08:09:02] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 08:09:02] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 08:09:02] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 08:09:02] INFO: getAllSubmissions for user 57830900-66c6-46a2-9a5c-5551354979b3 (role: student): found 2 submissions 
+[2026-01-23 08:09:02] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 08:09:04] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 08:09:04] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 08:09:05] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 08:09:05] INFO: getAllSubmissions for user 57830900-66c6-46a2-9a5c-5551354979b3 (role: student): found 2 submissions 
+[2026-01-23 08:09:05] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 08:09:05] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 08:09:05] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 08:09:05] INFO: getAllSubmissions for user 57830900-66c6-46a2-9a5c-5551354979b3 (role: student): found 2 submissions 
+[2026-01-23 08:09:31] INFO: Request: GET /api/health 
+[2026-01-23 08:10:02] INFO: Request: GET /api/health 
+[2026-01-23 08:10:32] INFO: Request: GET /api/health 
+[2026-01-23 08:11:02] INFO: Request: GET /api/health 
+[2026-01-23 08:11:32] INFO: Request: GET /api/health 
+[2026-01-23 08:12:02] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 08:12:02] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 08:12:02] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 08:12:02] INFO: getAllSubmissions for user 57830900-66c6-46a2-9a5c-5551354979b3 (role: student): found 2 submissions 
+[2026-01-23 08:12:02] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 08:12:02] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 08:12:02] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 08:12:02] INFO: getAllSubmissions for user 57830900-66c6-46a2-9a5c-5551354979b3 (role: student): found 2 submissions 
+[2026-01-23 08:12:03] INFO: Request: GET /api/health 
+[2026-01-23 08:12:05] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 08:12:05] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 08:12:05] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 08:12:05] INFO: getAllSubmissions for user 57830900-66c6-46a2-9a5c-5551354979b3 (role: student): found 2 submissions 
+[2026-01-23 08:12:05] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 08:12:05] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 08:12:05] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 08:12:05] INFO: getAllSubmissions for user 57830900-66c6-46a2-9a5c-5551354979b3 (role: student): found 2 submissions 
+[2026-01-23 08:12:10] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 08:12:10] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 08:12:10] INFO: getAllSubmissions for user 57830900-66c6-46a2-9a5c-5551354979b3 (role: student): found 2 submissions 
+[2026-01-23 08:12:10] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 08:12:10] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 08:12:10] INFO: getAllSubmissions for user 57830900-66c6-46a2-9a5c-5551354979b3 (role: student): found 2 submissions 
+[2026-01-23 08:12:23] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 08:12:23] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 08:12:23] INFO: getAllSubmissions for user 57830900-66c6-46a2-9a5c-5551354979b3 (role: student): found 2 submissions 
+[2026-01-23 08:12:23] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 08:12:23] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 08:12:23] INFO: getAllSubmissions for user 57830900-66c6-46a2-9a5c-5551354979b3 (role: student): found 2 submissions 
+[2026-01-23 08:12:33] INFO: Request: GET /api/health 
+[2026-01-23 08:12:45] INFO: Request: POST /api/files/upload 
+[2026-01-23 08:12:45] INFO: File uploaded: OFFSITE SPECIALISTS.jpg.jpeg -> 06930481-a74d-4035-bcbc-e98f4489d1b1.jpeg 
+[2026-01-23 08:12:45] INFO: Request: PUT /api/submissions/3e3fbaae-732f-4902-9b5b-dbf661e47451/submit 
+[2026-01-23 08:12:45] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 08:12:45] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 08:12:45] INFO: getAllSubmissions for user 57830900-66c6-46a2-9a5c-5551354979b3 (role: student): found 2 submissions 
+[2026-01-23 08:12:57] INFO: Request: POST /api/auth/login 
+[2026-01-23 08:12:58] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 08:12:58] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 08:12:58] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 08:12:58] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 08:12:58] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 10 submissions 
+[2026-01-23 08:13:03] INFO: Request: GET /api/health 
+[2026-01-23 08:13:08] INFO: Request: PUT /api/submissions/3e3fbaae-732f-4902-9b5b-dbf661e47451/status 
+[2026-01-23 08:13:08] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 08:13:08] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 08:13:08] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 08:13:08] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 10 submissions 
+[2026-01-23 08:13:20] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 08:13:20] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 08:13:20] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 08:13:20] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 10 submissions 
+[2026-01-23 08:13:20] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 08:13:20] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 08:13:20] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 08:13:20] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 10 submissions 
+[2026-01-23 08:13:33] INFO: Request: GET /api/health 
+[2026-01-23 08:14:03] INFO: Request: GET /api/health 
+[2026-01-23 08:14:33] INFO: Request: GET /api/health 
+[2026-01-23 08:15:03] INFO: Request: GET /api/health 
+[2026-01-23 08:15:34] INFO: Request: GET /api/health 
+[2026-01-23 08:16:04] INFO: Request: GET /api/health 
+[2026-01-23 08:16:34] INFO: Request: GET /api/health 
+[2026-01-23 08:17:04] INFO: Request: GET /api/health 
+[2026-01-23 08:17:34] INFO: Request: GET /api/health 
+[2026-01-23 08:18:04] INFO: Request: GET /api/health 
+[2026-01-23 08:18:34] INFO: Request: GET /api/health 
+[2026-01-23 08:19:04] INFO: Request: GET /api/health 
+[2026-01-23 08:19:34] INFO: Request: GET /api/health 
+[2026-01-23 08:20:05] INFO: Request: GET /api/health 
+[2026-01-23 08:20:35] INFO: Request: GET /api/health 
+[2026-01-23 08:21:05] INFO: Request: GET /api/health 
+[2026-01-23 08:21:35] INFO: Request: GET /api/health 
+[2026-01-23 08:22:05] INFO: Request: GET /api/health 
+[2026-01-23 08:22:35] INFO: Request: GET /api/health 
+[2026-01-23 08:23:05] INFO: Request: GET /api/health 
+[2026-01-23 08:23:36] INFO: Request: GET /api/health 
+[2026-01-23 08:24:06] INFO: Request: GET /api/health 
+[2026-01-23 08:24:36] INFO: Request: GET /api/health 
+[2026-01-23 08:25:06] INFO: Request: GET /api/health 
+[2026-01-23 08:25:36] INFO: Request: GET /api/health 
+[2026-01-23 08:26:06] INFO: Request: GET /api/health 
+[2026-01-23 08:26:36] INFO: Request: GET /api/health 
+[2026-01-23 08:27:06] INFO: Request: GET /api/health 
+[2026-01-23 08:27:37] INFO: Request: GET /api/health 
+[2026-01-23 08:28:07] INFO: Request: GET /api/health 
+[2026-01-23 08:28:37] INFO: Request: GET /api/health 
+[2026-01-23 08:29:07] INFO: Request: GET /api/health 
+[2026-01-23 08:29:37] INFO: Request: GET /api/health 
+[2026-01-23 08:30:07] INFO: Request: GET /api/health 
+[2026-01-23 08:30:37] INFO: Request: GET /api/health 
+[2026-01-23 08:31:07] INFO: Request: GET /api/health 
+[2026-01-23 08:31:38] INFO: Request: GET /api/health 
+[2026-01-23 08:32:08] INFO: Request: GET /api/health 
+[2026-01-23 08:32:38] INFO: Request: GET /api/health 
+[2026-01-23 08:33:08] INFO: Request: GET /api/health 
+[2026-01-23 08:33:38] INFO: Request: GET /api/health 
+[2026-01-23 08:34:08] INFO: Request: GET /api/health 
+[2026-01-23 08:34:38] INFO: Request: GET /api/health 
+[2026-01-23 08:35:08] INFO: Request: GET /api/health 
+[2026-01-23 08:35:39] INFO: Request: GET /api/health 
+[2026-01-23 08:36:09] INFO: Request: GET /api/health 
+[2026-01-23 08:36:39] INFO: Request: GET /api/health 
+[2026-01-23 08:37:09] INFO: Request: GET /api/health 
+[2026-01-23 08:37:39] INFO: Request: GET /api/health 
+[2026-01-23 10:06:19] INFO: Request: POST /api/auth/login 
+[2026-01-23 10:06:20] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 10:06:20] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 10:06:20] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 10:06:20] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 10:06:20] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 10 submissions 
+[2026-01-23 10:06:25] INFO: Request: GET /api/health 
+[2026-01-23 10:06:55] INFO: Request: GET /api/health 
+[2026-01-23 10:07:26] INFO: Request: GET /api/health 
+[2026-01-23 10:07:57] INFO: Request: GET /api/health 
+[2026-01-23 10:08:27] INFO: Request: GET /api/health 
+[2026-01-23 10:08:44] INFO: Request: POST /api/auth/register 
+[2026-01-23 10:08:44] ERROR: Registration failed: User already exists 
+[2026-01-23 10:08:50] INFO: Request: POST /api/auth/register 
+[2026-01-23 10:08:51] INFO: User registered: nilesh121@gmail.com 
+[2026-01-23 10:08:51] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 10:08:51] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 10:08:51] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 10:08:51] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 10 submissions 
+[2026-01-23 10:08:57] INFO: Request: GET /api/health 
+[2026-01-23 10:09:27] INFO: Request: GET /api/health 
+[2026-01-23 10:09:57] INFO: Request: GET /api/health 
+[2026-01-23 10:10:27] INFO: Request: GET /api/health 
+[2026-01-23 10:10:57] INFO: Request: GET /api/health 
+[2026-01-23 10:11:28] INFO: Request: GET /api/health 
+[2026-01-23 10:11:58] INFO: Request: GET /api/health 
+[2026-01-23 10:12:28] INFO: Request: GET /api/health 
+[2026-01-23 10:12:58] INFO: Request: GET /api/health 
+[2026-01-23 10:13:28] INFO: Request: GET /api/health 
+[2026-01-23 10:13:58] INFO: Request: GET /api/health 
+[2026-01-23 10:14:29] INFO: Request: GET /api/health 
+[2026-01-23 10:30:21] INFO: Request: GET /api/health 
+[2026-01-23 10:30:53] INFO: Request: GET /api/health 
+[2026-01-23 10:31:23] INFO: Request: GET /api/health 
+[2026-01-23 10:31:53] INFO: Request: GET /api/health 
+[2026-01-23 10:32:24] INFO: Request: GET /api/health 
+[2026-01-23 10:32:54] INFO: Request: GET /api/health 
+[2026-01-23 10:33:24] INFO: Request: GET /api/health 
+[2026-01-23 10:33:54] INFO: Request: GET /api/health 
+[2026-01-23 10:34:24] INFO: Request: GET /api/health 
+[2026-01-23 10:34:54] INFO: Request: GET /api/health 
+[2026-01-23 10:35:25] INFO: Request: GET /api/health 
+[2026-01-23 10:35:55] INFO: Request: GET /api/health 
+[2026-01-23 10:36:25] INFO: Request: GET /api/health 
+[2026-01-23 10:36:55] INFO: Request: GET /api/health 
+[2026-01-23 10:37:25] INFO: Request: GET /api/health 
+[2026-01-23 10:37:55] INFO: Request: GET /api/health 
+[2026-01-23 10:38:25] INFO: Request: GET /api/health 
+[2026-01-23 10:38:55] INFO: Request: GET /api/health 
+[2026-01-23 10:39:26] INFO: Request: GET /api/health 
+[2026-01-23 10:39:56] INFO: Request: GET /api/health 
+[2026-01-23 10:40:26] INFO: Request: GET /api/health 
+[2026-01-23 10:40:56] INFO: Request: GET /api/health 
+[2026-01-23 10:41:27] INFO: Request: GET /api/health 
+[2026-01-23 10:41:57] INFO: Request: GET /api/health 
+[2026-01-23 10:42:27] INFO: Request: GET /api/health 
+[2026-01-23 10:42:57] INFO: Request: GET /api/health 
+[2026-01-23 10:43:27] INFO: Request: GET /api/health 
+[2026-01-23 10:43:57] INFO: Request: GET /api/health 
+[2026-01-23 10:44:28] INFO: Request: GET /api/health 
+[2026-01-23 10:44:58] INFO: Request: GET /api/health 
+[2026-01-23 10:45:28] INFO: Request: GET /api/health 
+[2026-01-23 10:45:58] INFO: Request: GET /api/health 
+[2026-01-23 10:46:28] INFO: Request: GET /api/health 
+[2026-01-23 10:46:58] INFO: Request: GET /api/health 
+[2026-01-23 10:47:28] INFO: Request: GET /api/health 
+[2026-01-23 10:47:58] INFO: Request: GET /api/health 
+[2026-01-23 10:48:29] INFO: Request: GET /api/health 
+[2026-01-23 10:48:59] INFO: Request: GET /api/health 
+[2026-01-23 10:49:29] INFO: Request: GET /api/health 
+[2026-01-23 10:49:59] INFO: Request: GET /api/health 
+[2026-01-23 10:50:29] INFO: Request: GET /api/health 
+[2026-01-23 10:50:59] INFO: Request: GET /api/health 
+[2026-01-23 10:51:29] INFO: Request: GET /api/health 
+[2026-01-23 10:52:00] INFO: Request: GET /api/health 
+[2026-01-23 10:52:30] INFO: Request: GET /api/health 
+[2026-01-23 10:53:00] INFO: Request: GET /api/health 
+[2026-01-23 10:53:30] INFO: Request: GET /api/health 
+[2026-01-23 10:54:00] INFO: Request: GET /api/health 
+[2026-01-23 10:54:30] INFO: Request: GET /api/health 
+[2026-01-23 10:55:00] INFO: Request: GET /api/health 
+[2026-01-23 10:55:30] INFO: Request: GET /api/health 
+[2026-01-23 10:56:01] INFO: Request: GET /api/health 
+[2026-01-23 10:56:31] INFO: Request: GET /api/health 
+[2026-01-23 10:57:01] INFO: Request: GET /api/health 
+[2026-01-23 10:57:18] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 10:57:19] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 10:57:19] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 10:57:19] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 10 submissions 
+[2026-01-23 10:57:19] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 10:57:19] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 10:57:19] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 10:57:19] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 10 submissions 
+[2026-01-23 10:57:31] INFO: Request: GET /api/health 
+[2026-01-23 10:57:46] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 10:57:46] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 10:57:46] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 10:57:46] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 10 submissions 
+[2026-01-23 10:57:47] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 10:57:47] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 10:57:47] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 10:57:47] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 10 submissions 
+[2026-01-23 10:58:01] INFO: Request: GET /api/health 
+[2026-01-23 10:58:07] INFO: Request: PUT /api/submissions/3e3fbaae-732f-4902-9b5b-dbf661e47451/status 
+[2026-01-23 10:58:08] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 10:58:08] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 10:58:08] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 10:58:08] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 10 submissions 
+[2026-01-23 10:58:31] INFO: Request: GET /api/health 
+[2026-01-23 10:58:44] INFO: Request: POST /api/assignments 
+[2026-01-23 10:58:44] INFO: Creating assignment: vfghjhk with 3 students 
+[2026-01-23 10:58:44] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 10:58:44] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 10:58:44] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 10:58:44] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 13 submissions 
+[2026-01-23 10:59:02] INFO: Request: GET /api/health 
+[2026-01-23 10:59:11] INFO: Request: PUT /api/users/12345678-1234-1234-1234-123456789012 
+[2026-01-23 10:59:11] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 10:59:11] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 10:59:12] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 10:59:12] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 13 submissions 
+[2026-01-23 10:59:28] INFO: Request: PUT /api/users/12345678-1234-1234-1234-123456789012 
+[2026-01-23 10:59:28] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 10:59:28] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 13 submissions 
+[2026-01-23 10:59:28] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 10:59:28] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 10:59:32] INFO: Request: GET /api/health 
+[2026-01-23 11:00:02] INFO: Request: GET /api/health 
+[2026-01-23 11:00:32] INFO: Request: GET /api/health 
+[2026-01-23 11:01:02] INFO: Request: GET /api/health 
+[2026-01-23 11:01:33] INFO: Request: GET /api/health 
+[2026-01-23 11:02:03] INFO: Request: GET /api/health 
+[2026-01-23 11:02:33] INFO: Request: GET /api/health 
+[2026-01-23 11:03:03] INFO: Request: GET /api/health 
+[2026-01-23 11:03:33] INFO: Request: GET /api/health 
+[2026-01-23 11:04:03] INFO: Request: GET /api/health 
+[2026-01-23 11:04:34] INFO: Request: GET /api/health 
+[2026-01-23 11:05:04] INFO: Request: GET /api/health 
+[2026-01-23 11:05:34] INFO: Request: GET /api/health 
+[2026-01-23 11:05:58] INFO: Request: DELETE /api/users/8ceedb57-002a-40d8-b69c-2fd765070afb 
+[2026-01-23 11:05:58] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 11:05:58] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 11:05:58] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 11:05:58] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 9 submissions 
+[2026-01-23 11:06:04] INFO: Request: GET /api/health 
+[2026-01-23 11:06:35] INFO: Request: GET /api/health 
+[2026-01-23 11:07:05] INFO: Request: GET /api/health 
+[2026-01-23 11:07:35] INFO: Request: GET /api/health 
+[2026-01-23 11:08:05] INFO: Request: GET /api/health 
+[2026-01-23 11:08:35] INFO: Request: GET /api/health 
+[2026-01-23 11:09:05] INFO: Request: GET /api/health 
+[2026-01-23 11:09:35] INFO: Request: GET /api/health 
+[2026-01-23 11:10:06] INFO: Request: GET /api/health 
+[2026-01-23 11:10:36] INFO: Request: GET /api/health 
+[2026-01-23 11:11:06] INFO: Request: GET /api/health 
+[2026-01-23 11:11:36] INFO: Request: GET /api/health 
+[2026-01-23 11:12:06] INFO: Request: GET /api/health 
+[2026-01-23 11:12:37] INFO: Request: GET /api/health 
+[2026-01-23 11:12:41] INFO: Request: POST /api/auth/login 
+[2026-01-23 11:12:41] INFO: User logged in: nilesh121@gmail.com 
+[2026-01-23 11:12:41] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 11:12:41] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 11:12:41] INFO: getAllSubmissions for user 2e88c695-43d7-4ac3-9675-8befb6bb55bf (role: student): found 1 submissions 
+[2026-01-23 11:13:07] INFO: Request: GET /api/health 
+[2026-01-23 11:13:37] INFO: Request: GET /api/health 
+[2026-01-23 11:14:07] INFO: Request: GET /api/health 
+[2026-01-23 11:14:38] INFO: Request: GET /api/health 
+[2026-01-23 11:15:08] INFO: Request: GET /api/health 
+[2026-01-23 11:15:38] INFO: Request: GET /api/health 
+[2026-01-23 11:16:08] INFO: Request: GET /api/health 
+[2026-01-23 11:16:38] INFO: Request: GET /api/health 
+[2026-01-23 11:17:09] INFO: Request: GET /api/health 
+[2026-01-23 11:17:39] INFO: Request: GET /api/health 
+[2026-01-23 11:18:09] INFO: Request: GET /api/health 
+[2026-01-23 11:18:40] INFO: Request: GET /api/health 
+[2026-01-23 11:19:10] INFO: Request: GET /api/health 
+[2026-01-23 11:19:40] INFO: Request: GET /api/health 
+[2026-01-23 11:20:10] INFO: Request: GET /api/health 
+[2026-01-23 11:20:41] INFO: Request: GET /api/health 
+[2026-01-23 11:21:11] INFO: Request: GET /api/health 
+[2026-01-23 11:21:41] INFO: Request: GET /api/health 
+[2026-01-23 11:22:11] INFO: Request: GET /api/health 
+[2026-01-23 11:22:41] INFO: Request: GET /api/health 
+[2026-01-23 11:23:11] INFO: Request: GET /api/health 
+[2026-01-23 11:23:42] INFO: Request: GET /api/health 
+[2026-01-23 11:24:12] INFO: Request: GET /api/health 
+[2026-01-23 11:24:42] INFO: Request: GET /api/health 
+[2026-01-23 11:25:12] INFO: Request: GET /api/health 
+[2026-01-23 11:25:42] INFO: Request: GET /api/health 
+[2026-01-23 11:26:12] INFO: Request: GET /api/health 
+[2026-01-23 11:26:42] INFO: Request: GET /api/health 
+[2026-01-23 11:27:13] INFO: Request: GET /api/health 
+[2026-01-23 11:27:43] INFO: Request: GET /api/health 
+[2026-01-23 11:27:48] INFO: Request: POST /api/auth/login 
+[2026-01-23 11:27:48] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 11:27:48] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 11:27:48] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 11:27:48] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 11:27:48] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 9 submissions 
+[2026-01-23 11:28:13] INFO: Request: GET /api/health 
+[2026-01-23 11:28:43] INFO: Request: GET /api/health 
+[2026-01-23 11:29:13] INFO: Request: GET /api/health 
+[2026-01-23 11:29:43] INFO: Request: GET /api/health 
+[2026-01-23 11:30:11] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 11:30:11] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 11:30:11] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 11:30:11] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 9 submissions 
+[2026-01-23 11:30:11] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 11:30:11] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 11:30:11] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 9 submissions 
+[2026-01-23 11:30:11] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 11:30:14] INFO: Request: GET /api/health 
+[2026-01-23 11:30:24] INFO: Request: POST /api/auth/login 
+[2026-01-23 11:30:24] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 11:30:25] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 11:30:25] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 11:30:25] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 9 submissions 
+[2026-01-23 11:30:25] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 11:30:44] INFO: Request: GET /api/health 
+[2026-01-23 11:31:14] INFO: Request: GET /api/health 
+[2026-01-23 11:31:44] INFO: Request: GET /api/health 
+[2026-01-23 11:32:30] INFO: Request: GET /api/health 
+[2026-01-23 11:32:33] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 11:32:33] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 11:32:33] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 11:32:33] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 9 submissions 
+[2026-01-23 11:32:33] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 11:32:33] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 11:32:33] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 11:32:33] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 9 submissions 
+[2026-01-23 11:32:44] INFO: Request: POST /api/auth/login 
+[2026-01-23 11:32:44] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 11:32:44] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 11:32:44] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 11:32:44] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 11:32:44] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 9 submissions 
+[2026-01-23 11:33:00] INFO: Request: POST /api/auth/login 
+[2026-01-23 11:33:00] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 11:33:00] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 11:33:00] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 9 submissions 
+[2026-01-23 11:33:00] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 11:33:00] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 11:33:01] INFO: Request: GET /api/health 
+[2026-01-23 11:33:31] INFO: Request: GET /api/health 
+[2026-01-23 11:34:01] INFO: Request: GET /api/health 
+[2026-01-23 11:34:31] INFO: Request: GET /api/health 
+[2026-01-23 11:35:01] INFO: Request: GET /api/health 
+[2026-01-23 11:35:32] INFO: Request: GET /api/health 
+[2026-01-23 11:36:02] INFO: Request: GET /api/health 
+[2026-01-23 11:36:51] INFO: Request: GET / 
+[2026-01-23 11:36:52] INFO: Request: GET /favicon.ico 
+[2026-01-23 11:36:52] INFO: Request: GET /api/health 
+[2026-01-23 11:37:00] INFO: Request: GET /.well-known/appspecific/com.chrome.devtools.json 
+[2026-01-23 11:37:20] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 11:37:20] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 11:37:20] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 9 submissions 
+[2026-01-23 11:37:20] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 11:37:20] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 11:37:20] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 11:37:20] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 9 submissions 
+[2026-01-23 11:37:20] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 11:37:23] INFO: Request: GET /api/health 
+[2026-01-23 11:37:39] INFO: Request: POST /api/auth/login 
+[2026-01-23 11:37:39] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 11:37:40] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 11:37:40] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 11:37:40] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 11:37:40] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 9 submissions 
+[2026-01-23 11:37:53] INFO: Request: GET /api/health 
+[2026-01-23 11:38:23] INFO: Request: GET /api/health 
+[2026-01-23 11:38:53] INFO: Request: GET /api/health 
+[2026-01-23 11:39:23] INFO: Request: GET /api/health 
+[2026-01-23 11:39:53] INFO: Request: GET /api/health 
+[2026-01-23 11:40:23] INFO: Request: GET /api/health 
+[2026-01-23 11:40:54] INFO: Request: GET /api/health 
+[2026-01-23 11:41:24] INFO: Request: GET /api/health 
+[2026-01-23 11:41:54] INFO: Request: GET /api/health 
+[2026-01-23 11:42:24] INFO: Request: GET /api/health 
+[2026-01-23 11:42:57] INFO: Request: GET /api/health 
+[2026-01-23 11:43:28] INFO: Request: GET /api/health 
+[2026-01-23 11:43:58] INFO: Request: GET /api/health 
+[2026-01-23 11:44:28] INFO: Request: GET /api/health 
+[2026-01-23 11:44:58] INFO: Request: GET /api/health 
+[2026-01-23 11:45:28] INFO: Request: GET /api/health 
+[2026-01-23 11:45:58] INFO: Request: GET /api/health 
+[2026-01-23 11:46:29] INFO: Request: GET /api/health 
+[2026-01-23 11:46:59] INFO: Request: GET /api/health 
+[2026-01-23 11:47:29] INFO: Request: GET /api/health 
+[2026-01-23 11:47:59] INFO: Request: GET /api/health 
+[2026-01-23 11:48:29] INFO: Request: GET /api/health 
+[2026-01-23 11:48:59] INFO: Request: GET /api/health 
+[2026-01-23 11:49:30] INFO: Request: GET /api/health 
+[2026-01-23 11:50:00] INFO: Request: GET /api/health 
+[2026-01-23 11:50:30] INFO: Request: GET /api/health 
+[2026-01-23 11:51:00] INFO: Request: GET /api/health 
+[2026-01-23 11:51:30] INFO: Request: GET /api/health 
+[2026-01-23 11:52:00] INFO: Request: GET /api/health 
+[2026-01-23 11:52:31] INFO: Request: GET /api/health 
+[2026-01-23 11:53:01] INFO: Request: GET /api/health 
+[2026-01-23 11:53:31] INFO: Request: GET /api/health 
+[2026-01-23 11:54:01] INFO: Request: GET /api/health 
+[2026-01-23 11:54:31] INFO: Request: GET /api/health 
+[2026-01-23 11:55:01] INFO: Request: GET /api/health 
+[2026-01-23 11:55:42] INFO: Request: GET /api/health 
+[2026-01-23 11:56:12] INFO: Request: GET /api/health 
+[2026-01-23 11:56:42] INFO: Request: GET /api/health 
+[2026-01-23 11:57:13] INFO: Request: GET /api/health 
+[2026-01-23 11:57:43] INFO: Request: GET /api/health 
+[2026-01-23 11:58:13] INFO: Request: GET /api/health 
+[2026-01-23 11:58:13] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 11:58:43] INFO: Request: GET /api/health 
+[2026-01-23 11:58:43] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 11:59:13] INFO: Request: GET /api/health 
+[2026-01-23 11:59:13] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 11:59:43] INFO: Request: GET /api/health 
+[2026-01-23 11:59:43] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:00:14] INFO: Request: GET /api/health 
+[2026-01-23 12:00:14] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:00:44] INFO: Request: GET /api/health 
+[2026-01-23 12:00:44] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:01:14] INFO: Request: GET /api/health 
+[2026-01-23 12:01:14] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:01:44] INFO: Request: GET /api/health 
+[2026-01-23 12:01:44] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:02:15] INFO: Request: GET /api/health 
+[2026-01-23 12:02:15] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:02:45] INFO: Request: GET /api/health 
+[2026-01-23 12:02:45] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:03:15] INFO: Request: GET /api/health 
+[2026-01-23 12:03:15] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:03:46] INFO: Request: GET /api/health 
+[2026-01-23 12:03:46] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:04:17] INFO: Request: GET /api/health 
+[2026-01-23 12:04:17] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:04:47] INFO: Request: GET /api/health 
+[2026-01-23 12:04:47] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:05:17] INFO: Request: GET /api/health 
+[2026-01-23 12:05:17] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:05:47] INFO: Request: GET /api/health 
+[2026-01-23 12:05:47] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:06:18] INFO: Request: GET /api/health 
+[2026-01-23 12:06:18] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:06:48] INFO: Request: GET /api/health 
+[2026-01-23 12:06:48] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:07:16] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 12:07:16] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 12:07:16] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 12:07:16] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 12:07:16] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 12:07:16] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 12:07:16] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 9 submissions 
+[2026-01-23 12:07:16] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 12:07:16] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 12:07:16] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 12:07:16] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 12:07:16] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 12:07:16] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 12:07:16] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 9 submissions 
+[2026-01-23 12:07:18] INFO: Request: GET /api/health 
+[2026-01-23 12:07:18] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:07:33] INFO: Request: POST /api/auth/login 
+[2026-01-23 12:07:33] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 12:07:33] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 12:07:33] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 12:07:33] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 12:07:33] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 12:07:33] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 12:07:33] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 12:07:33] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 12:07:33] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 9 submissions 
+[2026-01-23 12:07:48] INFO: Request: GET /api/health 
+[2026-01-23 12:07:48] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:08:18] INFO: Request: GET /api/health 
+[2026-01-23 12:08:18] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:08:48] INFO: Request: GET /api/health 
+[2026-01-23 12:08:49] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:09:19] INFO: Request: GET /api/health 
+[2026-01-23 12:09:19] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:09:51] INFO: Request: GET /api/health 
+[2026-01-23 12:09:51] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:10:21] INFO: Request: GET /api/health 
+[2026-01-23 12:10:21] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:10:51] INFO: Request: GET /api/health 
+[2026-01-23 12:10:51] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:11:22] INFO: Request: GET /api/health 
+[2026-01-23 12:11:22] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:11:52] INFO: Request: GET /api/health 
+[2026-01-23 12:11:52] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:12:22] INFO: Request: GET /api/health 
+[2026-01-23 12:12:22] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:12:52] INFO: Request: GET /api/health 
+[2026-01-23 12:12:52] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:13:22] INFO: Request: GET /api/health 
+[2026-01-23 12:13:22] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:13:52] INFO: Request: GET /api/health 
+[2026-01-23 12:13:52] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:14:22] INFO: Request: GET /api/health 
+[2026-01-23 12:14:22] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:14:53] INFO: Request: GET /api/health 
+[2026-01-23 12:14:53] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:15:23] INFO: Request: GET /api/health 
+[2026-01-23 12:15:23] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:15:53] INFO: Request: GET /api/health 
+[2026-01-23 12:15:53] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:16:23] INFO: Request: GET /api/health 
+[2026-01-23 12:16:23] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:16:54] INFO: Request: GET /api/health 
+[2026-01-23 12:16:54] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:17:24] INFO: Request: GET /api/health 
+[2026-01-23 12:17:24] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:17:54] INFO: Request: GET /api/health 
+[2026-01-23 12:17:54] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:18:24] INFO: Request: GET /api/health 
+[2026-01-23 12:18:24] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:18:54] INFO: Request: GET /api/health 
+[2026-01-23 12:18:54] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:19:24] INFO: Request: GET /api/health 
+[2026-01-23 12:19:24] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:19:55] INFO: Request: GET /api/health 
+[2026-01-23 12:19:55] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:20:25] INFO: Request: GET /api/health 
+[2026-01-23 12:20:25] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:20:55] INFO: Request: GET /api/health 
+[2026-01-23 12:20:55] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:21:25] INFO: Request: GET /api/health 
+[2026-01-23 12:21:25] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:21:55] INFO: Request: GET /api/health 
+[2026-01-23 12:21:55] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:22:25] INFO: Request: GET /api/health 
+[2026-01-23 12:22:25] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:22:56] INFO: Request: GET /api/health 
+[2026-01-23 12:22:56] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:23:26] INFO: Request: GET /api/health 
+[2026-01-23 12:23:26] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:44:23] INFO: Request: POST /api/auth/login 
+[2026-01-23 12:44:23] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 12:44:23] ERROR: Exception: Class "App\Controllers\AuthController" not found 
+[2026-01-23 12:54:28] INFO: Request: GET /api/health 
+[2026-01-23 12:54:28] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:54:28] ERROR: Exception: Class "App\Controllers\HealthController" not found 
+[2026-01-23 12:57:04] INFO: Request: GET /api/health 
+[2026-01-23 12:57:04] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:57:04] ERROR: Exception: Class "App\Controllers\HealthController" not found 
+[2026-01-23 12:57:24] INFO: Request: GET /api/health 
+[2026-01-23 12:57:24] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 12:57:24] ERROR: Exception: Class "App\Controllers\HealthController" not found 
+[2026-01-23 13:01:55] INFO: Request: GET /api/health 
+[2026-01-23 13:01:55] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 13:01:55] ERROR: Exception: Class "App\Controllers\HealthController" not found 
+[2026-01-23 13:02:34] INFO: Request: POST /api/auth/login 
+[2026-01-23 13:02:34] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 13:02:34] ERROR: Exception: Class "App\Controllers\AuthController" not found 
+[2026-01-23 13:02:41] INFO: Request: POST /api/auth/login 
+[2026-01-23 13:02:41] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 13:02:41] ERROR: Exception: Class "App\Controllers\AuthController" not found 
+[2026-01-23 13:05:13] INFO: Request: GET /api/health 
+[2026-01-23 13:05:13] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 13:05:13] ERROR: Exception: Class "App\Controllers\HealthController" not found 
+[2026-01-23 13:09:42] INFO: Request: POST /api/auth/login 
+[2026-01-23 13:09:42] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 13:09:42] ERROR: Exception: Class "App\Controllers\AuthController" not found 
+[2026-01-23 13:10:15] INFO: Request: GET /api/health 
+[2026-01-23 13:10:15] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 13:10:15] ERROR: Exception: Class "App\Controllers\HealthController" not found 
+[2026-01-23 13:12:11] INFO: Request: GET /api/health 
+[2026-01-23 13:12:11] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 13:12:11] ERROR: Exception: Class "App\Controllers\HealthController" not found 
+[2026-01-23 13:12:15] INFO: Request: GET /api/health 
+[2026-01-23 13:12:15] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 13:12:15] ERROR: Exception: Class "App\Controllers\HealthController" not found 
+[2026-01-23 13:12:16] INFO: Request: GET /api/health 
+[2026-01-23 13:12:16] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 13:12:16] ERROR: Exception: Class "App\Controllers\HealthController" not found 
+[2026-01-23 13:12:16] INFO: Request: GET /api/health 
+[2026-01-23 13:12:16] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 13:12:16] ERROR: Exception: Class "App\Controllers\HealthController" not found 
+[2026-01-23 13:12:16] INFO: Request: GET /api/health 
+[2026-01-23 13:12:16] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 13:12:16] ERROR: Exception: Class "App\Controllers\HealthController" not found 
+[2026-01-23 13:12:17] INFO: Request: GET /api/health 
+[2026-01-23 13:12:17] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 13:12:17] ERROR: Exception: Class "App\Controllers\HealthController" not found 
+[2026-01-23 13:12:18] INFO: Request: GET /api/health 
+[2026-01-23 13:12:18] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 13:12:18] ERROR: Exception: Class "App\Controllers\HealthController" not found 
+[2026-01-23 13:12:32] INFO: Request: GET /api/health 
+[2026-01-23 13:12:32] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 13:12:32] ERROR: Exception: Class "App\Controllers\HealthController" not found 
+[2026-01-23 13:13:29] INFO: Request: GET /api/health 
+[2026-01-23 13:13:29] INFO: Parsed path: '/api/health' from REQUEST_URI: '/api/health' 
+[2026-01-23 13:13:46] INFO: Request: POST /api/auth/login 
+[2026-01-23 13:13:46] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 13:13:46] ERROR: Login failed: Invalid credentials 
+[2026-01-23 13:14:56] INFO: Request: POST /api/auth/login 
+[2026-01-23 13:14:56] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 13:14:56] ERROR: Login failed: Invalid credentials 
+[2026-01-23 13:18:10] INFO: Request: POST /api/auth/login 
+[2026-01-23 13:18:10] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 13:18:11] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 13:18:11] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 13:18:11] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 13:18:11] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 13:18:11] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 13:18:11] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 13:18:11] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 13:18:11] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 0 submissions 
+[2026-01-23 13:19:35] INFO: Request: POST /api/auth/register 
+[2026-01-23 13:19:35] INFO: Parsed path: '/api/auth/register' from REQUEST_URI: '/api/auth/register' 
+[2026-01-23 13:19:35] INFO: User registered: nilesh@prismadot.com 
+[2026-01-23 13:19:36] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 13:19:36] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 13:19:36] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 13:19:36] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 13:19:36] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 0 submissions 
+[2026-01-23 13:19:36] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 13:19:36] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 13:20:52] INFO: Request: POST /api/files/upload 
+[2026-01-23 13:20:52] INFO: Parsed path: '/api/files/upload' from REQUEST_URI: '/api/files/upload' 
+[2026-01-23 13:20:52] ERROR: Exception: explode(): Argument #2 ($string) must be of type string, array given 
+[2026-01-23 13:21:11] INFO: Request: POST /api/files/upload 
+[2026-01-23 13:21:11] INFO: Parsed path: '/api/files/upload' from REQUEST_URI: '/api/files/upload' 
+[2026-01-23 13:21:11] ERROR: Exception: explode(): Argument #2 ($string) must be of type string, array given 
+[2026-01-23 13:23:17] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 13:23:17] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 13:23:17] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 13:23:17] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 13:23:17] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 13:23:17] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 13:23:17] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 0 submissions 
+[2026-01-23 13:23:45] INFO: Request: POST /api/files/upload 
+[2026-01-23 13:23:45] INFO: Parsed path: '/api/files/upload' from REQUEST_URI: '/api/files/upload' 
+[2026-01-23 13:23:45] ERROR: Exception: explode(): Argument #2 ($string) must be of type string, array given 
+[2026-01-23 13:27:06] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 13:27:06] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 13:27:06] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 13:27:06] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 13:27:06] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 13:27:06] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 13:27:06] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 0 submissions 
+[2026-01-23 13:27:24] INFO: Request: POST /api/files/upload 
+[2026-01-23 13:27:24] INFO: Parsed path: '/api/files/upload' from REQUEST_URI: '/api/files/upload' 
+[2026-01-23 13:27:24] ERROR: File upload failed: File type not allowed 
+[2026-01-23 13:28:25] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 13:28:25] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 13:28:25] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 13:28:25] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 13:28:25] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 13:28:25] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 13:28:25] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 0 submissions 
+[2026-01-23 13:28:42] INFO: Request: POST /api/files/upload 
+[2026-01-23 13:28:42] INFO: Parsed path: '/api/files/upload' from REQUEST_URI: '/api/files/upload' 
+[2026-01-23 13:28:42] ERROR: File upload failed: File type not allowed 
+[2026-01-23 13:28:49] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 13:28:49] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 13:28:49] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 13:28:49] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 13:28:49] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 13:28:49] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 13:28:49] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 0 submissions 
+[2026-01-23 13:29:15] INFO: Request: POST /api/files/upload 
+[2026-01-23 13:29:15] INFO: Parsed path: '/api/files/upload' from REQUEST_URI: '/api/files/upload' 
+[2026-01-23 13:29:15] INFO: File uploaded: WhatsApp Image 2026-01-22 at 2.33.22 PM (1).jpeg -> 4a0ab1f6-7bef-42e6-b8ad-d4268207455c.jpeg 
+[2026-01-23 13:29:15] INFO: Request: POST /api/assignments 
+[2026-01-23 13:29:15] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments' 
+[2026-01-23 13:29:15] INFO: Creating assignment: dsfbnm with 1 students 
+[2026-01-23 13:29:15] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 13:29:15] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 13:29:15] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 13:29:15] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 13:29:15] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 1 submissions 
+[2026-01-23 13:29:15] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 13:29:15] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 13:39:35] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 13:39:35] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 13:39:50] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 13:39:50] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 13:39:50] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 1 submissions 
+[2026-01-23 13:39:59] INFO: Request: POST /api/auth/login 
+[2026-01-23 13:39:59] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 13:39:59] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 13:39:59] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 13:39:59] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 13:39:59] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 1 submissions 
+[2026-01-23 13:40:06] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 13:40:06] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 13:40:06] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 13:40:06] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 13:40:06] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 13:40:06] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 13:40:06] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 13:40:06] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 13:40:06] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 1 submissions 
+[2026-01-23 13:40:06] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 13:40:06] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 13:40:06] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 13:40:06] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 13:40:11] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 13:40:11] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 13:40:11] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 13:40:11] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 13:40:11] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 13:40:11] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 13:40:11] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 1 submissions 
+[2026-01-23 13:40:46] INFO: Request: POST /api/auth/login 
+[2026-01-23 13:40:46] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 13:40:46] INFO: User logged in: nilesh@prismadot.com 
+[2026-01-23 13:40:46] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 13:40:46] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 13:40:46] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 13:40:46] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 13:40:46] INFO: getAllSubmissions for user 5369cc0a-9a56-4653-bbb5-dba1516f2b81 (role: student): found 1 submissions 
+[2026-01-23 13:41:53] INFO: Request: POST /api/files/upload 
+[2026-01-23 13:41:53] INFO: Parsed path: '/api/files/upload' from REQUEST_URI: '/api/files/upload' 
+[2026-01-23 13:41:53] INFO: File uploaded: WhatsApp Image 2026-01-22 at 2.33.22 PM (1).jpeg -> 1b8309ca-ce00-4089-a588-0ed694453052.jpeg 
+[2026-01-23 13:41:53] INFO: Request: PUT /api/submissions/f360760d-6b0d-4260-bc01-9c345b6d930d/submit 
+[2026-01-23 13:41:53] INFO: Parsed path: '/api/submissions/f360760d-6b0d-4260-bc01-9c345b6d930d/submit' from REQUEST_URI: '/api/submissions/f360760d-6b0d-4260-bc01-9c345b6d930d/submit' 
+[2026-01-23 13:41:53] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 13:41:53] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 13:41:53] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 13:41:53] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 13:41:53] INFO: getAllSubmissions for user 5369cc0a-9a56-4653-bbb5-dba1516f2b81 (role: student): found 1 submissions 
+[2026-01-23 13:42:12] INFO: Request: POST /api/auth/login 
+[2026-01-23 13:42:12] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 13:42:12] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 13:42:12] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 13:42:12] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 13:42:12] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 13:42:12] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 13:42:12] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 13:42:12] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 13:42:12] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 1 submissions 
+[2026-01-23 13:42:42] INFO: Request: PUT /api/submissions/f360760d-6b0d-4260-bc01-9c345b6d930d/status 
+[2026-01-23 13:42:42] INFO: Parsed path: '/api/submissions/f360760d-6b0d-4260-bc01-9c345b6d930d/status' from REQUEST_URI: '/api/submissions/f360760d-6b0d-4260-bc01-9c345b6d930d/status' 
+[2026-01-23 13:42:42] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 13:42:42] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 13:42:42] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 13:42:42] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 13:42:42] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 13:42:42] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 13:42:42] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 1 submissions 
+[2026-01-23 13:42:50] INFO: Request: POST /api/auth/login 
+[2026-01-23 13:42:50] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 13:42:50] INFO: User logged in: nilesh@prismadot.com 
+[2026-01-23 13:42:50] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 13:42:50] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 13:42:50] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 13:42:50] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 13:42:50] INFO: getAllSubmissions for user 5369cc0a-9a56-4653-bbb5-dba1516f2b81 (role: student): found 1 submissions 
+[2026-01-23 13:43:05] INFO: Request: POST /api/files/upload 
+[2026-01-23 13:43:05] INFO: Parsed path: '/api/files/upload' from REQUEST_URI: '/api/files/upload' 
+[2026-01-23 13:43:05] INFO: File uploaded: WhatsApp Image 2026-01-22 at 2.33.22 PM (1).jpeg -> 5c063846-8dc1-41b9-8a91-0a4d91512a36.jpeg 
+[2026-01-23 13:43:05] INFO: Request: PUT /api/submissions/f360760d-6b0d-4260-bc01-9c345b6d930d/submit 
+[2026-01-23 13:43:05] INFO: Parsed path: '/api/submissions/f360760d-6b0d-4260-bc01-9c345b6d930d/submit' from REQUEST_URI: '/api/submissions/f360760d-6b0d-4260-bc01-9c345b6d930d/submit' 
+[2026-01-23 13:43:05] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 13:43:05] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 13:43:05] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 13:43:05] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 13:43:05] INFO: getAllSubmissions for user 5369cc0a-9a56-4653-bbb5-dba1516f2b81 (role: student): found 1 submissions 
+[2026-01-23 13:43:16] INFO: Request: POST /api/auth/login 
+[2026-01-23 13:43:16] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 13:43:16] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 13:43:16] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 13:43:16] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 13:43:16] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 13:43:16] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 13:43:16] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 13:43:16] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 13:43:16] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 1 submissions 
+[2026-01-23 13:43:31] INFO: Request: PUT /api/submissions/f360760d-6b0d-4260-bc01-9c345b6d930d/status 
+[2026-01-23 13:43:31] INFO: Parsed path: '/api/submissions/f360760d-6b0d-4260-bc01-9c345b6d930d/status' from REQUEST_URI: '/api/submissions/f360760d-6b0d-4260-bc01-9c345b6d930d/status' 
+[2026-01-23 13:43:31] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 13:43:31] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 13:43:31] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 1 submissions 
+[2026-01-23 13:43:31] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 13:43:31] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 13:43:31] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 13:43:31] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 13:48:27] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 13:48:27] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 13:48:27] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 13:48:27] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 13:48:27] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 13:48:27] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 13:48:27] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 1 submissions 
+[2026-01-23 13:49:19] INFO: Request: POST /api/auth/register 
+[2026-01-23 13:49:19] INFO: Parsed path: '/api/auth/register' from REQUEST_URI: '/api/auth/register' 
+[2026-01-23 13:49:19] ERROR: Registration failed: User already exists 
+[2026-01-23 13:49:39] INFO: Request: POST /api/auth/login 
+[2026-01-23 13:49:39] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 13:49:39] ERROR: Login failed: Invalid credentials 
+[2026-01-23 13:49:52] INFO: Request: POST /api/auth/login 
+[2026-01-23 13:49:52] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 13:49:52] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 13:49:52] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 13:49:52] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 13:49:52] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 13:49:52] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 13:49:52] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 1 submissions 
+[2026-01-23 13:49:52] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 13:49:52] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 13:57:08] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 13:57:08] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 13:57:08] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 1 submissions 
+[2026-01-23 13:57:36] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 13:57:36] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 13:57:40] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 13:57:40] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 13:57:40] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 13:57:40] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 13:57:40] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 13:57:40] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 13:57:40] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 13:57:40] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 13:57:40] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 1 submissions 
+[2026-01-23 13:57:40] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 13:57:40] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 13:57:40] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 1 submissions 
+[2026-01-23 13:57:40] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 13:57:40] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 13:57:40] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 1 submissions 
+[2026-01-23 13:57:40] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 13:57:40] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 13:57:40] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 1 submissions 
+[2026-01-23 13:57:46] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 13:57:46] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 13:57:46] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 13:57:46] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 13:57:46] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 13:57:46] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 13:57:46] INFO: Request: POST /api/auth/login 
+[2026-01-23 13:57:46] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 13:57:46] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 13:57:47] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 13:57:47] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 13:57:47] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 13:57:47] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 13:57:47] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 13:57:47] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 13:57:47] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 1 submissions 
+[2026-01-23 13:59:32] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 13:59:32] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 13:59:32] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 13:59:32] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 13:59:32] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 13:59:32] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 13:59:32] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 1 submissions 
+[2026-01-23 13:59:52] INFO: Request: POST /api/auth/login 
+[2026-01-23 13:59:52] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 13:59:52] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 13:59:52] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 13:59:52] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 13:59:52] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 13:59:52] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 13:59:52] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 1 submissions 
+[2026-01-23 13:59:52] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 13:59:52] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 14:00:15] INFO: Request: POST /api/files/upload 
+[2026-01-23 14:00:15] INFO: Parsed path: '/api/files/upload' from REQUEST_URI: '/api/files/upload' 
+[2026-01-23 14:00:15] ERROR: File upload failed: File type not allowed 
+[2026-01-23 14:00:38] INFO: Request: POST /api/files/upload 
+[2026-01-23 14:00:38] INFO: Parsed path: '/api/files/upload' from REQUEST_URI: '/api/files/upload' 
+[2026-01-23 14:00:38] INFO: File uploaded: life coaches.jpg (1).jpeg -> 3b958857-dd2a-4445-b210-1dec0eae7acf.jpeg 
+[2026-01-23 14:00:38] INFO: Request: POST /api/assignments 
+[2026-01-23 14:00:38] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments' 
+[2026-01-23 14:00:38] INFO: Creating assignment: test with 1 students 
+[2026-01-23 14:00:39] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 14:00:39] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 14:00:39] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 14:00:39] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 14:00:39] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 14:00:39] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 14:00:39] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 2 submissions 
+[2026-01-23 14:00:49] INFO: Request: POST /api/auth/login 
+[2026-01-23 14:00:49] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 14:00:49] INFO: User logged in: nilesh@prismadot.com 
+[2026-01-23 14:00:49] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 14:00:49] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 14:00:49] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 14:00:49] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 14:00:49] INFO: getAllSubmissions for user 5369cc0a-9a56-4653-bbb5-dba1516f2b81 (role: student): found 2 submissions 
+[2026-01-23 14:01:38] INFO: Request: POST /api/files/upload 
+[2026-01-23 14:01:38] INFO: Parsed path: '/api/files/upload' from REQUEST_URI: '/api/files/upload' 
+[2026-01-23 14:01:38] INFO: File uploaded: WhatsApp Image 2026-01-22 at 2.33.22 PM.jpeg -> 61f699f5-f588-49ab-bc90-2d06254398f4.jpeg 
+[2026-01-23 14:01:38] INFO: Request: PUT /api/submissions/dc45d374-1cc6-4bfd-b293-43517ffb182b/submit 
+[2026-01-23 14:01:38] INFO: Parsed path: '/api/submissions/dc45d374-1cc6-4bfd-b293-43517ffb182b/submit' from REQUEST_URI: '/api/submissions/dc45d374-1cc6-4bfd-b293-43517ffb182b/submit' 
+[2026-01-23 14:01:38] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 14:01:38] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 14:01:38] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 14:01:38] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 14:01:38] INFO: getAllSubmissions for user 5369cc0a-9a56-4653-bbb5-dba1516f2b81 (role: student): found 2 submissions 
+[2026-01-23 14:01:51] INFO: Request: POST /api/auth/login 
+[2026-01-23 14:01:51] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 14:01:52] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 14:01:52] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 14:01:52] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 14:01:52] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 2 submissions 
+[2026-01-23 14:01:52] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 14:01:52] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 14:01:52] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 14:01:52] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 14:05:41] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 14:05:41] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 14:05:41] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 14:05:41] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 14:05:41] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 14:05:41] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 14:05:41] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 2 submissions 
+[2026-01-23 14:35:19] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 14:35:19] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 14:35:19] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 14:35:19] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 14:35:53] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 14:35:53] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 14:35:53] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 2 submissions 
+[2026-01-23 14:35:58] INFO: Request: POST /api/auth/login 
+[2026-01-23 14:35:58] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 14:35:58] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 14:35:58] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 14:35:58] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 14:35:58] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 14:35:58] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 14:35:58] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 14:35:58] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 14:35:58] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 2 submissions 
+[2026-01-23 14:36:03] INFO: Request: PUT /api/submissions/dc45d374-1cc6-4bfd-b293-43517ffb182b/status 
+[2026-01-23 14:36:03] INFO: Parsed path: '/api/submissions/dc45d374-1cc6-4bfd-b293-43517ffb182b/status' from REQUEST_URI: '/api/submissions/dc45d374-1cc6-4bfd-b293-43517ffb182b/status' 
+[2026-01-23 14:36:03] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 14:36:03] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 14:36:03] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 14:36:03] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 14:36:03] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 14:36:03] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 14:36:03] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 2 submissions 
+[2026-01-23 14:37:28] INFO: Request: POST /api/auth/login 
+[2026-01-23 14:37:28] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 14:37:28] INFO: User logged in: nilesh@prismadot.com 
+[2026-01-23 14:37:28] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 14:37:28] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 14:37:28] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 14:37:28] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 14:37:28] INFO: getAllSubmissions for user 5369cc0a-9a56-4653-bbb5-dba1516f2b81 (role: student): found 2 submissions 
+[2026-01-23 14:42:58] INFO: Request: POST /api/auth/login 
+[2026-01-23 14:42:58] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 14:42:58] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 14:42:58] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 14:42:58] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 14:42:58] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 14:42:58] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 14:42:58] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 14:42:58] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 14:42:58] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 2 submissions 
+[2026-01-23 14:49:41] INFO: Request: POST /api/auth/login 
+[2026-01-23 14:49:41] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 14:49:41] INFO: User logged in: nilesh@prismadot.com 
+[2026-01-23 14:49:41] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 14:49:41] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 14:49:41] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 14:49:41] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 14:49:41] INFO: getAllSubmissions for user 5369cc0a-9a56-4653-bbb5-dba1516f2b81 (role: student): found 2 submissions 
+[2026-01-23 14:50:09] INFO: Request: POST /api/auth/login 
+[2026-01-23 14:50:09] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 14:50:09] INFO: User logged in: nilesh@prismadot.com 
+[2026-01-23 14:50:09] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 14:50:09] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 14:50:09] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 14:50:09] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 14:50:09] INFO: getAllSubmissions for user 5369cc0a-9a56-4653-bbb5-dba1516f2b81 (role: student): found 2 submissions 
+[2026-01-23 14:50:17] INFO: Request: POST /api/auth/login 
+[2026-01-23 14:50:17] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 14:50:17] INFO: User logged in: nilesh@prismadot.com 
+[2026-01-23 14:50:17] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 14:50:17] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 14:50:17] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 14:50:17] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 14:50:17] INFO: getAllSubmissions for user 5369cc0a-9a56-4653-bbb5-dba1516f2b81 (role: student): found 2 submissions 
+[2026-01-23 14:50:24] INFO: Request: POST /api/auth/login 
+[2026-01-23 14:50:24] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 14:50:24] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 14:50:24] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 14:50:24] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 14:50:24] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 14:50:24] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 14:50:24] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 14:50:24] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 2 submissions 
+[2026-01-23 14:50:24] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 14:50:33] INFO: Request: POST /api/auth/login 
+[2026-01-23 14:50:33] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 14:50:34] ERROR: Login failed: Invalid credentials 
+[2026-01-23 14:50:37] INFO: Request: POST /api/auth/login 
+[2026-01-23 14:50:37] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 14:50:37] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 14:50:37] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 14:50:37] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 14:50:37] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 14:50:37] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 14:50:37] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 14:50:37] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 14:50:37] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 2 submissions 
+[2026-01-23 14:51:18] INFO: Request: POST /api/auth/login 
+[2026-01-23 14:51:18] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 14:51:18] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 14:51:18] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 14:51:18] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 14:51:18] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 14:51:18] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 14:51:18] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 14:51:18] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 14:51:18] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 2 submissions 
+[2026-01-23 14:51:38] INFO: Request: POST /api/assignments 
+[2026-01-23 14:51:38] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments' 
+[2026-01-23 14:51:38] INFO: Creating assignment: test  with 1 students 
+[2026-01-23 14:51:38] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 14:51:38] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 14:51:38] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 14:51:38] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 14:51:38] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 14:51:38] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 14:51:38] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 3 submissions 
+[2026-01-23 14:51:47] INFO: Request: POST /api/auth/login 
+[2026-01-23 14:51:47] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 14:51:47] INFO: User logged in: nilesh@prismadot.com 
+[2026-01-23 14:51:47] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 14:51:47] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 14:51:47] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 14:51:47] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 14:51:47] INFO: getAllSubmissions for user 5369cc0a-9a56-4653-bbb5-dba1516f2b81 (role: student): found 3 submissions 
+[2026-01-23 14:57:23] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 14:57:23] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 14:57:23] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 14:57:23] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 14:57:23] INFO: getAllSubmissions for user 5369cc0a-9a56-4653-bbb5-dba1516f2b81 (role: student): found 3 submissions 
+[2026-01-23 14:57:52] INFO: Request: POST /api/files/upload 
+[2026-01-23 14:57:52] INFO: Parsed path: '/api/files/upload' from REQUEST_URI: '/api/files/upload' 
+[2026-01-23 14:57:52] INFO: File uploaded: WhatsApp Image 2026-01-22 at 2.33.22 PM.pdf -> 1af62236-78ec-492f-bc72-7ac355fb45c4.pdf 
+[2026-01-23 14:57:53] INFO: Request: PUT /api/submissions/ce46f72e-4801-40bd-aa92-17595b3b3db2/submit 
+[2026-01-23 14:57:53] INFO: Parsed path: '/api/submissions/ce46f72e-4801-40bd-aa92-17595b3b3db2/submit' from REQUEST_URI: '/api/submissions/ce46f72e-4801-40bd-aa92-17595b3b3db2/submit' 
+[2026-01-23 14:57:53] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 14:57:53] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 14:57:53] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 14:57:53] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 14:57:53] INFO: getAllSubmissions for user 5369cc0a-9a56-4653-bbb5-dba1516f2b81 (role: student): found 3 submissions 
+[2026-01-23 14:57:53] INFO: Request: POST /api/files/upload 
+[2026-01-23 14:57:53] INFO: Parsed path: '/api/files/upload' from REQUEST_URI: '/api/files/upload' 
+[2026-01-23 14:57:53] INFO: File uploaded: WhatsApp Image 2026-01-22 at 2.33.22 PM (1).jpeg -> 65992dc2-bed2-471f-8549-9da616ad0c01.jpeg 
+[2026-01-23 14:57:53] INFO: Request: PUT /api/submissions/ce46f72e-4801-40bd-aa92-17595b3b3db2/submit 
+[2026-01-23 14:57:53] INFO: Parsed path: '/api/submissions/ce46f72e-4801-40bd-aa92-17595b3b3db2/submit' from REQUEST_URI: '/api/submissions/ce46f72e-4801-40bd-aa92-17595b3b3db2/submit' 
+[2026-01-23 14:57:53] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 14:57:53] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 14:57:53] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 14:57:53] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 14:57:53] INFO: getAllSubmissions for user 5369cc0a-9a56-4653-bbb5-dba1516f2b81 (role: student): found 3 submissions 
+[2026-01-23 14:57:54] INFO: Request: POST /api/files/upload 
+[2026-01-23 14:57:54] INFO: Parsed path: '/api/files/upload' from REQUEST_URI: '/api/files/upload' 
+[2026-01-23 14:57:54] INFO: File uploaded: WhatsApp Image 2026-01-22 at 2.33.22 PM.jpeg -> a0eafb27-da01-45e1-8ff1-de2f26b609b8.jpeg 
+[2026-01-23 14:57:54] INFO: Request: PUT /api/submissions/ce46f72e-4801-40bd-aa92-17595b3b3db2/submit 
+[2026-01-23 14:57:54] INFO: Parsed path: '/api/submissions/ce46f72e-4801-40bd-aa92-17595b3b3db2/submit' from REQUEST_URI: '/api/submissions/ce46f72e-4801-40bd-aa92-17595b3b3db2/submit' 
+[2026-01-23 14:57:54] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 14:57:54] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 14:57:54] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 14:57:54] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 14:57:54] INFO: getAllSubmissions for user 5369cc0a-9a56-4653-bbb5-dba1516f2b81 (role: student): found 3 submissions 
+[2026-01-23 14:57:54] INFO: Request: POST /api/files/upload 
+[2026-01-23 14:57:54] INFO: Parsed path: '/api/files/upload' from REQUEST_URI: '/api/files/upload' 
+[2026-01-23 14:57:54] INFO: File uploaded: assignment-a1-attachment (1).jpeg -> 05e2cd48-f015-4f63-8b4a-32e55a7a99ae.jpeg 
+[2026-01-23 14:57:54] INFO: Request: PUT /api/submissions/ce46f72e-4801-40bd-aa92-17595b3b3db2/submit 
+[2026-01-23 14:57:54] INFO: Parsed path: '/api/submissions/ce46f72e-4801-40bd-aa92-17595b3b3db2/submit' from REQUEST_URI: '/api/submissions/ce46f72e-4801-40bd-aa92-17595b3b3db2/submit' 
+[2026-01-23 14:57:54] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 14:57:54] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 14:57:54] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 14:57:54] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 14:57:54] INFO: getAllSubmissions for user 5369cc0a-9a56-4653-bbb5-dba1516f2b81 (role: student): found 3 submissions 
+[2026-01-23 14:58:04] INFO: Request: POST /api/auth/login 
+[2026-01-23 14:58:04] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 14:58:05] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 14:58:05] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 14:58:05] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 14:58:05] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 14:58:05] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 14:58:05] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 3 submissions 
+[2026-01-23 14:58:05] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 14:58:05] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 14:58:33] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 14:58:33] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 14:58:33] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 14:58:33] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 14:58:33] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 14:58:33] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 14:58:33] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 3 submissions 
+[2026-01-23 15:03:28] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 15:03:28] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 15:03:28] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 15:03:28] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 15:03:28] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 15:03:28] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 15:03:28] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 3 submissions 
+[2026-01-23 15:07:44] INFO: Request: POST /api/auth/login 
+[2026-01-23 15:07:44] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 15:07:44] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 15:07:45] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 15:07:45] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 15:07:45] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 3 submissions 
+[2026-01-23 15:07:45] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 15:07:45] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 15:07:45] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 15:07:45] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 15:14:14] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 15:14:14] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 15:14:45] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 15:14:45] INFO: Request: POST /api/auth/login 
+[2026-01-23 15:14:45] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 15:14:45] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 15:14:45] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 15:14:45] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 15:14:45] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 3 submissions 
+[2026-01-23 15:14:45] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 15:14:45] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 15:14:45] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 15:14:45] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 15:14:45] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 15:14:45] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 15:14:45] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 15:14:45] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 3 submissions 
+[2026-01-23 15:15:22] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 15:15:22] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 15:15:22] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 15:15:22] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 15:15:22] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 15:15:22] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 15:15:22] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 3 submissions 
+[2026-01-23 15:52:30] INFO: Request: POST /api/auth/login 
+[2026-01-23 15:52:30] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 15:52:30] INFO: User logged in: nilesh@prismadot.com 
+[2026-01-23 15:52:30] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 15:52:30] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 15:52:30] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 15:52:30] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 15:52:30] INFO: getAllSubmissions for user 5369cc0a-9a56-4653-bbb5-dba1516f2b81 (role: student): found 3 submissions 
+[2026-01-23 15:54:41] INFO: Request: POST /api/files/upload 
+[2026-01-23 15:54:41] INFO: Parsed path: '/api/files/upload' from REQUEST_URI: '/api/files/upload' 
+[2026-01-23 15:54:41] INFO: File uploaded: Via ferrata på Monte Procinto-cinque.pdf -> 08a00457-6c14-4e84-8ea4-493782019e40.pdf 
+[2026-01-23 15:54:41] INFO: Request: POST /api/assignments 
+[2026-01-23 15:54:41] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments' 
+[2026-01-23 15:54:41] INFO: Creating assignment: Day 1 Task with 1 students 
+[2026-01-23 15:54:41] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 15:54:41] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 15:54:41] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 15:54:41] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 15:54:41] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 4 submissions 
+[2026-01-23 15:54:41] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 15:54:41] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 15:54:49] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 15:54:49] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 15:54:49] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 15:54:49] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 15:54:49] INFO: getAllSubmissions for user 5369cc0a-9a56-4653-bbb5-dba1516f2b81 (role: student): found 4 submissions 
+[2026-01-23 15:54:53] INFO: Request: POST /api/auth/login 
+[2026-01-23 15:54:53] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 15:54:53] INFO: User logged in: nilesh@prismadot.com 
+[2026-01-23 15:54:53] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 15:54:53] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 15:54:53] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 15:54:53] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 15:54:53] INFO: getAllSubmissions for user 5369cc0a-9a56-4653-bbb5-dba1516f2b81 (role: student): found 4 submissions 
+[2026-01-23 15:56:32] INFO: Request: POST /api/files/upload 
+[2026-01-23 15:56:32] INFO: Parsed path: '/api/files/upload' from REQUEST_URI: '/api/files/upload' 
+[2026-01-23 15:56:32] INFO: File uploaded: Assignment 1.pdf -> 67a67849-9de1-48ae-8faf-b7037123834e.pdf 
+[2026-01-23 15:56:32] INFO: Request: PUT /api/submissions/a16b014a-5ab3-45ce-8f2f-2a9cca175eda/submit 
+[2026-01-23 15:56:32] INFO: Parsed path: '/api/submissions/a16b014a-5ab3-45ce-8f2f-2a9cca175eda/submit' from REQUEST_URI: '/api/submissions/a16b014a-5ab3-45ce-8f2f-2a9cca175eda/submit' 
+[2026-01-23 15:56:32] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 15:56:32] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 15:56:32] INFO: getAllSubmissions for user 5369cc0a-9a56-4653-bbb5-dba1516f2b81 (role: student): found 4 submissions 
+[2026-01-23 15:56:32] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 15:56:32] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 15:56:33] INFO: Request: POST /api/files/upload 
+[2026-01-23 15:56:33] INFO: Parsed path: '/api/files/upload' from REQUEST_URI: '/api/files/upload' 
+[2026-01-23 15:56:33] INFO: File uploaded: PrismaDot Schedule.pdf -> 9470dcc5-785f-4b72-bb29-c1736f584d23.pdf 
+[2026-01-23 15:56:33] INFO: Request: PUT /api/submissions/a16b014a-5ab3-45ce-8f2f-2a9cca175eda/submit 
+[2026-01-23 15:56:33] INFO: Parsed path: '/api/submissions/a16b014a-5ab3-45ce-8f2f-2a9cca175eda/submit' from REQUEST_URI: '/api/submissions/a16b014a-5ab3-45ce-8f2f-2a9cca175eda/submit' 
+[2026-01-23 15:56:34] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 15:56:34] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 15:56:34] INFO: getAllSubmissions for user 5369cc0a-9a56-4653-bbb5-dba1516f2b81 (role: student): found 4 submissions 
+[2026-01-23 15:56:34] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 15:56:34] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 15:56:35] INFO: Request: POST /api/files/upload 
+[2026-01-23 15:56:35] INFO: Parsed path: '/api/files/upload' from REQUEST_URI: '/api/files/upload' 
+[2026-01-23 15:56:35] INFO: File uploaded: Abstract  (1).pdf -> 8205b3d9-3b59-4082-b265-2a37fe4fb275.pdf 
+[2026-01-23 15:56:35] INFO: Request: PUT /api/submissions/a16b014a-5ab3-45ce-8f2f-2a9cca175eda/submit 
+[2026-01-23 15:56:35] INFO: Parsed path: '/api/submissions/a16b014a-5ab3-45ce-8f2f-2a9cca175eda/submit' from REQUEST_URI: '/api/submissions/a16b014a-5ab3-45ce-8f2f-2a9cca175eda/submit' 
+[2026-01-23 15:56:35] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 15:56:35] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 15:56:35] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 15:56:35] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 15:56:35] INFO: getAllSubmissions for user 5369cc0a-9a56-4653-bbb5-dba1516f2b81 (role: student): found 4 submissions 
+[2026-01-23 15:56:36] INFO: Request: POST /api/files/upload 
+[2026-01-23 15:56:36] INFO: Parsed path: '/api/files/upload' from REQUEST_URI: '/api/files/upload' 
+[2026-01-23 15:56:36] INFO: File uploaded: Abstract .pdf -> eb4ee18f-63a7-4ee6-9640-7b06bc70549e.pdf 
+[2026-01-23 15:56:37] INFO: Request: PUT /api/submissions/a16b014a-5ab3-45ce-8f2f-2a9cca175eda/submit 
+[2026-01-23 15:56:37] INFO: Parsed path: '/api/submissions/a16b014a-5ab3-45ce-8f2f-2a9cca175eda/submit' from REQUEST_URI: '/api/submissions/a16b014a-5ab3-45ce-8f2f-2a9cca175eda/submit' 
+[2026-01-23 15:56:37] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 15:56:37] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 15:56:37] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 15:56:37] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 15:56:37] INFO: getAllSubmissions for user 5369cc0a-9a56-4653-bbb5-dba1516f2b81 (role: student): found 4 submissions 
+[2026-01-23 15:56:51] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 15:56:51] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 15:56:51] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 15:56:51] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 15:56:51] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 15:56:51] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 15:56:51] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 4 submissions 
+[2026-01-23 15:57:23] INFO: Request: PUT /api/submissions/a16b014a-5ab3-45ce-8f2f-2a9cca175eda/status 
+[2026-01-23 15:57:23] INFO: Parsed path: '/api/submissions/a16b014a-5ab3-45ce-8f2f-2a9cca175eda/status' from REQUEST_URI: '/api/submissions/a16b014a-5ab3-45ce-8f2f-2a9cca175eda/status' 
+[2026-01-23 15:57:23] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 15:57:23] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 15:57:23] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 15:57:23] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 15:57:23] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 4 submissions 
+[2026-01-23 15:57:23] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 15:57:23] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 15:57:32] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 15:57:32] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 15:57:32] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 15:57:32] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 15:57:32] INFO: getAllSubmissions for user 5369cc0a-9a56-4653-bbb5-dba1516f2b81 (role: student): found 4 submissions 
+[2026-01-23 15:58:02] INFO: Request: POST /api/files/upload 
+[2026-01-23 15:58:02] INFO: Parsed path: '/api/files/upload' from REQUEST_URI: '/api/files/upload' 
+[2026-01-23 15:58:02] INFO: File uploaded: Assignment 1.pdf -> 19abd503-a174-413e-a19c-5d00360159ee.pdf 
+[2026-01-23 15:58:03] INFO: Request: PUT /api/submissions/a16b014a-5ab3-45ce-8f2f-2a9cca175eda/submit 
+[2026-01-23 15:58:03] INFO: Parsed path: '/api/submissions/a16b014a-5ab3-45ce-8f2f-2a9cca175eda/submit' from REQUEST_URI: '/api/submissions/a16b014a-5ab3-45ce-8f2f-2a9cca175eda/submit' 
+[2026-01-23 15:58:03] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 15:58:03] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 15:58:03] INFO: getAllSubmissions for user 5369cc0a-9a56-4653-bbb5-dba1516f2b81 (role: student): found 4 submissions 
+[2026-01-23 15:58:03] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 15:58:03] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 15:58:11] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 15:58:11] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 15:58:11] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 15:58:11] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 15:58:11] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 15:58:11] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 15:58:11] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 4 submissions 
+[2026-01-23 15:58:26] INFO: Request: PUT /api/submissions/a16b014a-5ab3-45ce-8f2f-2a9cca175eda/status 
+[2026-01-23 15:58:26] INFO: Parsed path: '/api/submissions/a16b014a-5ab3-45ce-8f2f-2a9cca175eda/status' from REQUEST_URI: '/api/submissions/a16b014a-5ab3-45ce-8f2f-2a9cca175eda/status' 
+[2026-01-23 15:58:26] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 15:58:26] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 15:58:26] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 15:58:26] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 15:58:26] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 15:58:26] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 15:58:26] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 4 submissions 
+[2026-01-23 15:58:34] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 15:58:34] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 15:58:34] INFO: getAllSubmissions for user 5369cc0a-9a56-4653-bbb5-dba1516f2b81 (role: student): found 4 submissions 
+[2026-01-23 15:58:34] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 15:58:34] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 15:59:58] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 15:59:58] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 15:59:58] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 15:59:58] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 15:59:58] INFO: getAllSubmissions for user 5369cc0a-9a56-4653-bbb5-dba1516f2b81 (role: student): found 4 submissions 
+[2026-01-23 16:01:12] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 16:01:12] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 16:01:12] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 16:01:12] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 16:01:12] INFO: getAllSubmissions for user 5369cc0a-9a56-4653-bbb5-dba1516f2b81 (role: student): found 4 submissions 
+[2026-01-23 16:04:29] INFO: Request: POST /api/auth/register 
+[2026-01-23 16:04:29] INFO: Parsed path: '/api/auth/register' from REQUEST_URI: '/api/auth/register' 
+[2026-01-23 16:04:29] INFO: User registered: nileshpatil@prismadot.com 
+[2026-01-23 16:05:41] INFO: Request: POST /api/auth/login 
+[2026-01-23 16:05:41] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 16:05:41] ERROR: Login failed: Invalid credentials 
+[2026-01-23 16:05:49] INFO: Request: POST /api/auth/login 
+[2026-01-23 16:05:49] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 16:05:49] INFO: User logged in: nileshpatil@prismadot.com 
+[2026-01-23 16:05:49] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 16:05:49] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 16:05:49] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 16:05:49] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 16:05:49] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 16:05:49] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 16:05:49] INFO: getAllSubmissions for user 3e06aefb-b36c-4a16-a2c5-fe94aaeefd0d (role: admin): found 4 submissions 
+[2026-01-23 16:42:19] INFO: Request: POST /api/auth/login 
+[2026-01-23 16:42:19] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 16:42:19] INFO: User logged in: nilesh@prismadot.com 
+[2026-01-23 16:42:20] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 16:42:20] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 16:42:20] INFO: getAllSubmissions for user 5369cc0a-9a56-4653-bbb5-dba1516f2b81 (role: student): found 4 submissions 
+[2026-01-23 16:42:20] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 16:42:20] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 16:55:13] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 16:55:13] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 16:55:13] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 16:55:13] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 16:55:13] ERROR: Get all submissions failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 's.submitted_file_urls' in 'SELECT' 
+[2026-01-23 16:55:25] INFO: Request: POST /api/auth/login 
+[2026-01-23 16:55:25] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 16:55:26] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 16:55:26] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 16:55:26] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 16:55:26] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 16:55:26] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 16:55:26] ERROR: Get all submissions failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 's.submitted_file_urls' in 'SELECT' 
+[2026-01-23 16:55:26] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 16:55:26] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 16:55:33] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 16:55:33] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 16:55:33] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 16:55:33] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 16:55:33] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 16:55:33] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 16:55:33] ERROR: Get all submissions failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 's.submitted_file_urls' in 'SELECT' 
+[2026-01-23 16:55:57] INFO: Request: POST /api/auth/register 
+[2026-01-23 16:55:57] INFO: Parsed path: '/api/auth/register' from REQUEST_URI: '/api/auth/register' 
+[2026-01-23 16:55:57] ERROR: Registration failed: User already exists 
+[2026-01-23 16:56:04] INFO: Request: POST /api/auth/register 
+[2026-01-23 16:56:04] INFO: Parsed path: '/api/auth/register' from REQUEST_URI: '/api/auth/register' 
+[2026-01-23 16:56:04] INFO: User registered: nilesh123@prismadot.com 
+[2026-01-23 16:56:04] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 16:56:04] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 16:56:04] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 16:56:04] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 16:56:04] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 16:56:04] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 16:56:04] ERROR: Get all submissions failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 's.submitted_file_urls' in 'SELECT' 
+[2026-01-23 16:56:15] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 16:56:15] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 16:56:15] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 16:56:15] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 16:56:15] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 16:56:15] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 16:56:15] ERROR: Get all submissions failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 's.submitted_file_urls' in 'SELECT' 
+[2026-01-23 16:56:42] INFO: Request: POST /api/auth/login 
+[2026-01-23 16:56:42] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 16:56:42] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 16:56:42] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 16:56:42] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 16:56:42] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 16:56:42] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 16:56:42] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 16:56:42] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 16:56:42] ERROR: Get all submissions failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 's.submitted_file_urls' in 'SELECT' 
+[2026-01-23 16:57:03] INFO: Request: POST /api/auth/register 
+[2026-01-23 16:57:03] INFO: Parsed path: '/api/auth/register' from REQUEST_URI: '/api/auth/register' 
+[2026-01-23 16:57:03] INFO: User registered: test1@prismadot.com 
+[2026-01-23 16:57:03] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 16:57:03] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 16:57:03] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 16:57:03] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 16:57:03] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 16:57:03] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 16:57:03] ERROR: Get all submissions failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 's.submitted_file_urls' in 'SELECT' 
+[2026-01-23 17:01:19] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 17:01:19] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 17:01:19] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 17:01:19] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 17:01:19] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 17:01:19] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 17:01:19] ERROR: Get all submissions failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 's.submitted_file_urls' in 'SELECT' 
+[2026-01-23 17:01:55] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 17:01:55] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 17:01:55] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 17:01:55] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 17:01:55] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 17:01:55] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 17:01:55] ERROR: Get all submissions failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 's.submitted_file_urls' in 'SELECT' 
+[2026-01-23 17:02:16] INFO: Request: POST /api/auth/register 
+[2026-01-23 17:02:16] INFO: Parsed path: '/api/auth/register' from REQUEST_URI: '/api/auth/register' 
+[2026-01-23 17:02:16] INFO: User registered: test1123@prismadot.com 
+[2026-01-23 17:02:16] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 17:02:16] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 17:02:16] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 17:02:16] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 17:02:16] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 17:02:16] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 17:02:16] ERROR: Get all submissions failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 's.submitted_file_urls' in 'SELECT' 
+[2026-01-23 17:07:31] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 17:07:31] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 17:07:31] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 17:07:31] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 17:08:06] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 17:08:06] INFO: Request: POST /api/auth/login 
+[2026-01-23 17:08:06] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 17:08:06] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 17:08:06] ERROR: Get all submissions failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 's.submitted_file_urls' in 'SELECT' 
+[2026-01-23 17:08:06] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 17:08:06] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 17:08:06] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 17:08:06] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 17:08:06] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 17:08:06] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 17:08:06] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 17:08:06] ERROR: Get all submissions failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 's.submitted_file_urls' in 'SELECT' 
+[2026-01-23 17:08:14] INFO: Request: DELETE /api/users/bb992091-bd6f-4279-a8d6-97057500ee7e 
+[2026-01-23 17:08:14] INFO: Parsed path: '/api/users/bb992091-bd6f-4279-a8d6-97057500ee7e' from REQUEST_URI: '/api/users/bb992091-bd6f-4279-a8d6-97057500ee7e' 
+[2026-01-23 17:08:14] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 17:08:14] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 17:08:14] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 17:08:14] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 17:08:14] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 17:08:14] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 17:08:14] ERROR: Get all submissions failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 's.submitted_file_urls' in 'SELECT' 
+[2026-01-23 17:08:17] INFO: Request: DELETE /api/users/49399e84-409e-4111-af1a-d32cea2e0d45 
+[2026-01-23 17:08:17] INFO: Parsed path: '/api/users/49399e84-409e-4111-af1a-d32cea2e0d45' from REQUEST_URI: '/api/users/49399e84-409e-4111-af1a-d32cea2e0d45' 
+[2026-01-23 17:08:17] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 17:08:17] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 17:08:17] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 17:08:17] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 17:08:17] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 17:08:17] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 17:08:17] ERROR: Get all submissions failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 's.submitted_file_urls' in 'SELECT' 
+[2026-01-23 17:08:21] INFO: Request: DELETE /api/users/5369cc0a-9a56-4653-bbb5-dba1516f2b81 
+[2026-01-23 17:08:21] INFO: Parsed path: '/api/users/5369cc0a-9a56-4653-bbb5-dba1516f2b81' from REQUEST_URI: '/api/users/5369cc0a-9a56-4653-bbb5-dba1516f2b81' 
+[2026-01-23 17:08:21] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 17:08:21] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 17:08:21] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 17:08:21] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 17:08:21] ERROR: Get all submissions failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 's.submitted_file_urls' in 'SELECT' 
+[2026-01-23 17:08:21] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 17:08:21] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 17:08:24] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 17:08:24] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 17:08:24] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 17:08:24] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 17:08:24] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 17:08:24] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 17:08:24] ERROR: Get all submissions failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 's.submitted_file_urls' in 'SELECT' 
+[2026-01-23 17:09:11] INFO: Request: POST /api/files/upload 
+[2026-01-23 17:09:11] INFO: Parsed path: '/api/files/upload' from REQUEST_URI: '/api/files/upload' 
+[2026-01-23 17:09:11] INFO: File uploaded: WhatsApp Image 2026-01-22 at 2.33.22 PM.pdf -> 425cc0b9-d784-4b86-a360-3bb28665c974.pdf 
+[2026-01-23 17:09:11] INFO: Request: POST /api/assignments 
+[2026-01-23 17:09:11] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments' 
+[2026-01-23 17:09:11] INFO: Creating assignment: test  with 1 students 
+[2026-01-23 17:09:12] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 17:09:12] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 17:09:12] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 17:09:12] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 17:09:12] ERROR: Get all submissions failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 's.submitted_file_urls' in 'SELECT' 
+[2026-01-23 17:09:12] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 17:09:12] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 17:09:36] INFO: Request: POST /api/auth/login 
+[2026-01-23 17:09:36] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 17:09:36] ERROR: Login failed: Invalid credentials 
+[2026-01-23 17:09:53] INFO: Request: POST /api/auth/login 
+[2026-01-23 17:09:53] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 17:09:53] ERROR: Login failed: Invalid credentials 
+[2026-01-23 17:10:31] INFO: Request: POST /api/auth/login 
+[2026-01-23 17:10:31] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 17:10:31] ERROR: Login failed: Invalid credentials 
+[2026-01-23 17:10:45] INFO: Request: POST /api/auth/login 
+[2026-01-23 17:10:45] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 17:10:45] ERROR: Login failed: Invalid credentials 
+[2026-01-23 17:10:50] INFO: Request: POST /api/auth/login 
+[2026-01-23 17:10:50] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 17:10:51] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 17:10:51] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 17:10:51] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 17:10:51] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 17:10:51] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 17:10:51] ERROR: Get all submissions failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 's.submitted_file_urls' in 'SELECT' 
+[2026-01-23 17:10:51] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 17:10:51] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 17:11:12] INFO: Request: POST /api/auth/register 
+[2026-01-23 17:11:12] INFO: Parsed path: '/api/auth/register' from REQUEST_URI: '/api/auth/register' 
+[2026-01-23 17:11:12] INFO: User registered: nilesh1@prismadot.com 
+[2026-01-23 17:11:12] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 17:11:12] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 17:11:12] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 17:11:12] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 17:11:12] ERROR: Get all submissions failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 's.submitted_file_urls' in 'SELECT' 
+[2026-01-23 17:11:12] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 17:11:12] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 17:11:42] INFO: Request: POST /api/files/upload 
+[2026-01-23 17:11:42] INFO: Parsed path: '/api/files/upload' from REQUEST_URI: '/api/files/upload' 
+[2026-01-23 17:11:42] INFO: File uploaded: WhatsApp Image 2026-01-22 at 2.33.22 PM.pdf -> 3d6b7812-cf98-4362-93d0-bb6c7b9ca893.pdf 
+[2026-01-23 17:11:42] INFO: Request: POST /api/assignments 
+[2026-01-23 17:11:42] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments' 
+[2026-01-23 17:11:42] INFO: Creating assignment: test  with 2 students 
+[2026-01-23 17:11:42] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 17:11:42] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 17:11:42] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 17:11:42] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 17:11:42] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 17:11:42] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 17:11:42] ERROR: Get all submissions failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 's.submitted_file_urls' in 'SELECT' 
+[2026-01-23 17:11:56] INFO: Request: POST /api/auth/login 
+[2026-01-23 17:11:56] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 17:11:56] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 17:11:56] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 17:11:56] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 17:11:56] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 17:11:56] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 17:11:56] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 17:11:56] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 17:11:56] ERROR: Get all submissions failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 's.submitted_file_urls' in 'SELECT' 
+[2026-01-23 17:12:09] INFO: Request: POST /api/auth/login 
+[2026-01-23 17:12:09] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 17:12:09] INFO: User logged in: nilesh1@prismadot.com 
+[2026-01-23 17:12:10] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 17:12:10] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 17:12:10] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 17:12:10] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 17:12:10] ERROR: Get all submissions failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 's.submitted_file_urls' in 'SELECT' 
+[2026-01-23 17:12:15] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 17:12:15] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 17:12:15] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 17:12:15] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 17:12:15] ERROR: Get all submissions failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 's.submitted_file_urls' in 'SELECT' 
+[2026-01-23 17:12:17] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 17:12:17] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 17:12:17] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 17:12:17] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 17:12:17] ERROR: Get all submissions failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 's.submitted_file_urls' in 'SELECT' 
+[2026-01-23 17:15:58] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 17:15:58] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 17:15:58] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 17:15:58] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 17:15:58] ERROR: Get all submissions failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 's.submitted_file_urls' in 'SELECT' 
+[2026-01-23 17:16:01] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 17:16:01] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 17:16:01] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 17:16:01] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 17:16:01] ERROR: Get all submissions failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 's.submitted_file_urls' in 'SELECT' 
+[2026-01-23 17:16:04] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 17:16:04] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 17:16:04] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 17:16:04] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 17:16:04] ERROR: Get all submissions failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 's.submitted_file_urls' in 'SELECT' 
+[2026-01-23 17:16:07] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 17:16:07] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 17:16:07] ERROR: Get all submissions failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 's.submitted_file_urls' in 'SELECT' 
+[2026-01-23 17:16:07] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 17:16:07] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 17:16:13] INFO: Request: POST /api/auth/login 
+[2026-01-23 17:16:13] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 17:16:13] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 17:16:13] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 17:16:13] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 17:16:13] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 17:16:13] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 17:16:13] ERROR: Get all submissions failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 's.submitted_file_urls' in 'SELECT' 
+[2026-01-23 17:16:13] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 17:16:13] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 17:16:33] INFO: Request: POST /api/assignments 
+[2026-01-23 17:16:33] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments' 
+[2026-01-23 17:16:33] INFO: Creating assignment: test with 2 students 
+[2026-01-23 17:16:35] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 17:16:35] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 17:16:35] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 17:16:35] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 17:16:35] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 17:16:35] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 17:16:35] ERROR: Get all submissions failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 's.submitted_file_urls' in 'SELECT' 
+[2026-01-23 17:16:54] INFO: Request: POST /api/auth/login 
+[2026-01-23 17:16:54] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 17:16:55] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 17:16:55] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 17:16:55] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 17:16:55] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 17:16:55] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 17:16:55] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 17:16:55] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 17:16:55] ERROR: Get all submissions failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 's.submitted_file_urls' in 'SELECT' 
+[2026-01-23 17:17:09] INFO: Request: POST /api/auth/login 
+[2026-01-23 17:17:09] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 17:17:09] INFO: User logged in: nilesh1@prismadot.com 
+[2026-01-23 17:17:17] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 17:17:17] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 17:17:17] ERROR: Get all submissions failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 's.submitted_file_urls' in 'SELECT' 
+[2026-01-23 17:17:17] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 17:17:17] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 17:19:22] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 17:19:22] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 17:19:22] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 17:19:22] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 17:19:22] ERROR: Get all submissions failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 's.submitted_file_urls' in 'SELECT' 
+[2026-01-23 17:19:28] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 17:19:28] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 17:19:28] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 17:19:28] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 17:19:28] ERROR: Get all submissions failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 's.submitted_file_urls' in 'SELECT' 
+[2026-01-23 17:22:22] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 17:22:22] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 17:22:22] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 17:22:22] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 17:22:22] ERROR: Get all submissions failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 's.submitted_file_urls' in 'SELECT' 
+[2026-01-23 17:22:45] INFO: Request: POST /api/files/upload 
+[2026-01-23 17:22:45] INFO: Parsed path: '/api/files/upload' from REQUEST_URI: '/api/files/upload' 
+[2026-01-23 17:22:45] INFO: File uploaded: WhatsApp Image 2026-01-22 at 2.33.22 PM (1).jpeg -> da949870-c825-47da-bba6-b28ea058baf3.jpeg 
+[2026-01-23 17:22:45] INFO: Request: POST /api/files/upload 
+[2026-01-23 17:22:45] INFO: Parsed path: '/api/files/upload' from REQUEST_URI: '/api/files/upload' 
+[2026-01-23 17:22:45] INFO: File uploaded: WhatsApp Image 2026-01-22 at 2.33.22 PM.pdf -> 2a8a56e2-3476-4216-8082-960d25d6de17.pdf 
+[2026-01-23 17:22:45] INFO: Request: POST /api/files/upload 
+[2026-01-23 17:22:45] INFO: Parsed path: '/api/files/upload' from REQUEST_URI: '/api/files/upload' 
+[2026-01-23 17:22:45] INFO: File uploaded: Monali Bed-final.pdf -> 02792e51-c678-4c2b-bc7f-4f82106c047c.pdf 
+[2026-01-23 17:22:45] INFO: Request: PUT /api/submissions/8d5867d8-0d7b-43aa-b8ea-394cf89f0c20/submit 
+[2026-01-23 17:22:45] INFO: Parsed path: '/api/submissions/8d5867d8-0d7b-43aa-b8ea-394cf89f0c20/submit' from REQUEST_URI: '/api/submissions/8d5867d8-0d7b-43aa-b8ea-394cf89f0c20/submit' 
+[2026-01-23 17:22:45] ERROR: Submit assignment failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'submitted_file_urls' in 'SET' 
+[2026-01-23 17:22:59] INFO: Request: POST /api/files/upload 
+[2026-01-23 17:22:59] INFO: Parsed path: '/api/files/upload' from REQUEST_URI: '/api/files/upload' 
+[2026-01-23 17:22:59] INFO: File uploaded: WhatsApp Image 2026-01-22 at 2.33.22 PM (1).jpeg -> db6d2ff0-1eff-4609-a533-a1a78998fdc6.jpeg 
+[2026-01-23 17:23:00] INFO: Request: POST /api/files/upload 
+[2026-01-23 17:23:00] INFO: Parsed path: '/api/files/upload' from REQUEST_URI: '/api/files/upload' 
+[2026-01-23 17:23:00] INFO: File uploaded: WhatsApp Image 2026-01-22 at 2.33.22 PM.pdf -> cea84805-0406-4bc9-a717-999bf05ba67f.pdf 
+[2026-01-23 17:23:00] INFO: Request: POST /api/files/upload 
+[2026-01-23 17:23:00] INFO: Parsed path: '/api/files/upload' from REQUEST_URI: '/api/files/upload' 
+[2026-01-23 17:23:00] INFO: File uploaded: Monali Bed-final.pdf -> 5db144d5-6e53-4f5a-9c3b-7773c7f4516c.pdf 
+[2026-01-23 17:23:00] INFO: Request: PUT /api/submissions/8d5867d8-0d7b-43aa-b8ea-394cf89f0c20/submit 
+[2026-01-23 17:23:00] INFO: Parsed path: '/api/submissions/8d5867d8-0d7b-43aa-b8ea-394cf89f0c20/submit' from REQUEST_URI: '/api/submissions/8d5867d8-0d7b-43aa-b8ea-394cf89f0c20/submit' 
+[2026-01-23 17:23:00] ERROR: Submit assignment failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'submitted_file_urls' in 'SET' 
+[2026-01-23 17:25:50] INFO: Request: POST /api/files/upload 
+[2026-01-23 17:25:50] INFO: Parsed path: '/api/files/upload' from REQUEST_URI: '/api/files/upload' 
+[2026-01-23 17:25:50] INFO: File uploaded: WhatsApp Image 2026-01-22 at 2.33.22 PM (1).jpeg -> 18d40e7c-736b-4bb9-9905-662a2dc93d5e.jpeg 
+[2026-01-23 17:25:50] INFO: Request: PUT /api/submissions/8d5867d8-0d7b-43aa-b8ea-394cf89f0c20/submit 
+[2026-01-23 17:25:50] INFO: Parsed path: '/api/submissions/8d5867d8-0d7b-43aa-b8ea-394cf89f0c20/submit' from REQUEST_URI: '/api/submissions/8d5867d8-0d7b-43aa-b8ea-394cf89f0c20/submit' 
+[2026-01-23 17:25:50] ERROR: Submit assignment failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'submitted_file_urls' in 'SET' 
+[2026-01-23 17:30:43] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 17:30:43] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 17:30:43] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 17:30:43] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 17:30:43] INFO: getAllSubmissions for user 9fbedd69-ffb3-46d9-b291-4d1659f17360 (role: student): found 2 submissions 
+[2026-01-23 17:31:08] INFO: Request: POST /api/files/upload 
+[2026-01-23 17:31:08] INFO: Parsed path: '/api/files/upload' from REQUEST_URI: '/api/files/upload' 
+[2026-01-23 17:31:08] INFO: File uploaded: WhatsApp Image 2026-01-22 at 2.33.22 PM (1).jpeg -> e20f3410-1dfb-41cf-af38-7740460f3af1.jpeg 
+[2026-01-23 17:31:09] INFO: Request: POST /api/files/upload 
+[2026-01-23 17:31:09] INFO: Parsed path: '/api/files/upload' from REQUEST_URI: '/api/files/upload' 
+[2026-01-23 17:31:09] INFO: File uploaded: WhatsApp Image 2026-01-22 at 2.33.22 PM.pdf -> aa094f83-0808-41b8-ab75-b33c1d90e819.pdf 
+[2026-01-23 17:31:09] INFO: Request: PUT /api/submissions/7cb4c584-1fc9-4fb9-80f8-e0446d0dfbf6/submit 
+[2026-01-23 17:31:09] INFO: Parsed path: '/api/submissions/7cb4c584-1fc9-4fb9-80f8-e0446d0dfbf6/submit' from REQUEST_URI: '/api/submissions/7cb4c584-1fc9-4fb9-80f8-e0446d0dfbf6/submit' 
+[2026-01-23 17:31:09] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 17:31:09] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 17:31:09] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 17:31:09] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 17:31:09] INFO: getAllSubmissions for user 9fbedd69-ffb3-46d9-b291-4d1659f17360 (role: student): found 2 submissions 
+[2026-01-23 17:31:17] INFO: Request: GET /api/files/3d6b7812-cf98-4362-93d0-bb6c7b9ca893 
+[2026-01-23 17:31:17] INFO: Parsed path: '/api/files/3d6b7812-cf98-4362-93d0-bb6c7b9ca893' from REQUEST_URI: '/api/files/3d6b7812-cf98-4362-93d0-bb6c7b9ca893' 
+[2026-01-23 17:31:48] INFO: Request: POST /api/files/upload 
+[2026-01-23 17:31:48] INFO: Parsed path: '/api/files/upload' from REQUEST_URI: '/api/files/upload' 
+[2026-01-23 17:31:48] INFO: File uploaded: assignment-a1-attachment.jpeg -> a7164f80-53a4-4a13-af9e-1111d13f405c.jpeg 
+[2026-01-23 17:31:48] INFO: Request: PUT /api/submissions/a4fb0f1f-2bc7-4c03-9df6-443a2c846ab5/submit 
+[2026-01-23 17:31:48] INFO: Parsed path: '/api/submissions/a4fb0f1f-2bc7-4c03-9df6-443a2c846ab5/submit' from REQUEST_URI: '/api/submissions/a4fb0f1f-2bc7-4c03-9df6-443a2c846ab5/submit' 
+[2026-01-23 17:31:48] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 17:31:48] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 17:31:48] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 17:31:48] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 17:31:48] INFO: getAllSubmissions for user 9fbedd69-ffb3-46d9-b291-4d1659f17360 (role: student): found 2 submissions 
+[2026-01-23 17:31:56] INFO: Request: POST /api/auth/login 
+[2026-01-23 17:31:56] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 17:31:57] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 17:31:57] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 17:31:57] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 17:31:57] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 17:31:57] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 17:31:57] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 17:31:57] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 17:31:57] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 5 submissions 
+[2026-01-23 17:32:07] INFO: Request: PUT /api/submissions/a4fb0f1f-2bc7-4c03-9df6-443a2c846ab5/status 
+[2026-01-23 17:32:07] INFO: Parsed path: '/api/submissions/a4fb0f1f-2bc7-4c03-9df6-443a2c846ab5/status' from REQUEST_URI: '/api/submissions/a4fb0f1f-2bc7-4c03-9df6-443a2c846ab5/status' 
+[2026-01-23 17:32:07] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 17:32:07] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 17:32:07] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 17:32:07] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 17:32:07] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 17:32:07] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 5 submissions 
+[2026-01-23 17:32:07] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 17:32:40] INFO: Request: GET /api/files/a7164f80-53a4-4a13-af9e-1111d13f405c 
+[2026-01-23 17:32:40] INFO: Parsed path: '/api/files/a7164f80-53a4-4a13-af9e-1111d13f405c' from REQUEST_URI: '/api/files/a7164f80-53a4-4a13-af9e-1111d13f405c' 
+[2026-01-23 17:33:05] INFO: Request: PUT /api/submissions/a4fb0f1f-2bc7-4c03-9df6-443a2c846ab5/status 
+[2026-01-23 17:33:05] INFO: Parsed path: '/api/submissions/a4fb0f1f-2bc7-4c03-9df6-443a2c846ab5/status' from REQUEST_URI: '/api/submissions/a4fb0f1f-2bc7-4c03-9df6-443a2c846ab5/status' 
+[2026-01-23 17:33:05] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 17:33:05] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 17:33:05] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 17:33:05] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 17:33:05] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 17:33:05] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 17:33:05] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 5 submissions 
+[2026-01-23 17:33:12] INFO: Request: PUT /api/submissions/3ee14e7e-7f1b-4bd0-bb4b-6cec1f8b6b3f/status 
+[2026-01-23 17:33:12] INFO: Parsed path: '/api/submissions/3ee14e7e-7f1b-4bd0-bb4b-6cec1f8b6b3f/status' from REQUEST_URI: '/api/submissions/3ee14e7e-7f1b-4bd0-bb4b-6cec1f8b6b3f/status' 
+[2026-01-23 17:33:12] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 17:33:12] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 17:33:12] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 17:33:12] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 17:33:12] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 17:33:12] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 17:33:12] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 5 submissions 
+[2026-01-23 17:55:44] INFO: Request: POST /api/auth/login 
+[2026-01-23 17:55:44] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 17:55:44] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 17:55:45] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 17:55:45] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-01-23 17:55:45] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 17:55:45] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 17:55:45] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 17:55:45] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 17:55:45] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 5 submissions 
+[2026-01-23 17:56:26] INFO: Request: POST /api/auth/login 
+[2026-01-23 17:56:26] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 17:56:26] ERROR: Login failed: Invalid credentials 
+[2026-01-23 17:56:32] INFO: Request: POST /api/auth/login 
+[2026-01-23 17:56:32] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-01-23 17:56:32] INFO: User logged in: admin@prismadot.com 
+[2026-01-23 17:56:33] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-01-23 17:56:33] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-01-23 17:56:33] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 5 submissions 
+[2026-01-23 17:56:33] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-01-23 17:56:33] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-01-23 17:56:33] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-01-23 17:56:33] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 

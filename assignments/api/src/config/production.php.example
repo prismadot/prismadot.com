@@ -1,0 +1,51 @@
+<?php
+/**
+ * Production Configuration for Hostinger
+ * 
+ * IMPORTANT: This file contains sensitive credentials.
+ * - Create this file on Hostinger ONLY
+ * - NEVER commit to Git
+ * - Replace placeholders with actual Hostinger credentials
+ * 
+ * Steps:
+ * 1. Copy to: src/config/production.php (on Hostinger server only)
+ * 2. Replace all credentials with your actual Hostinger values
+ * 3. Make sure env.php will find and require this file
+ * 4. Delete this .example file
+ */
+
+// Database Configuration
+define('DB_HOST', 'auth-db678.hstgr.io');      // Replace with your Hostinger DB host
+define('DB_PORT', 3306);                        // Usually 3306
+define('DB_NAME', 'u946701582_assignment');     // Replace with your DB name
+define('DB_USER', 'u946701582_assignment');     // Replace with your DB user
+define('DB_PASSWORD', '5~^n8gWl@8On');          // Replace with your DB password
+
+// JWT Configuration
+define('JWT_SECRET', '7a8f3c9d2e1b4a6f9c5d2e8a1b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b');  // Change this!
+define('JWT_ALGORITHM', 'HS256');               // Do not change
+define('JWT_EXPIRATION', 86400);                // 24 hours in seconds
+
+// Application Settings
+define('APP_ENV', 'production');
+define('APP_DEBUG', false);                     // NEVER true in production
+define('APP_URL', 'https://assignments.prismadot.com');
+
+// CORS Settings
+define('CORS_ALLOWED_ORIGINS', 'https://assignments.prismadot.com,https://www.assignments.prismadot.com');
+
+// File Upload Settings
+define('MAX_FILE_SIZE', 10485760);              // 10MB
+define('UPLOAD_DIR', 'uploads');
+define('ALLOWED_FILE_TYPES', 'pdf,doc,docx,xls,xlsx,ppt,pptx,jpg,jpeg,png,gif,zip');
+
+// Email Configuration (Optional)
+define('MAIL_DRIVER', 'smtp');
+define('MAIL_HOST', 'smtp.mailtrap.io');
+define('MAIL_PORT', 465);
+define('MAIL_USERNAME', '');
+define('MAIL_PASSWORD', '');
+define('MAIL_FROM_ADDRESS', 'noreply@prismadot.com');
+
+// Hostinger Mode
+define('HOSTINGER_MODE', true);

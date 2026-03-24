@@ -1,0 +1,13 @@
+[2026-02-07 07:19:31] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-02-07 07:19:31] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-02-07 07:19:31] INFO: getAllSubmissions for user 8fc87c80-d3ac-44ac-bb62-4a2f1a6d42df (role: student): found 2 submissions 
+[2026-02-07 07:20:00] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-02-07 07:20:00] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-02-07 07:20:20] INFO: Request: POST /api/auth/login 
+[2026-02-07 07:20:20] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-02-07 07:20:20] INFO: User logged in: anjalitarate894@gmail.com 
+[2026-02-07 07:20:21] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-02-07 07:20:21] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-02-07 07:20:21] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-02-07 07:20:21] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-02-07 07:20:21] INFO: getAllSubmissions for user 8fc87c80-d3ac-44ac-bb62-4a2f1a6d42df (role: student): found 2 submissions 

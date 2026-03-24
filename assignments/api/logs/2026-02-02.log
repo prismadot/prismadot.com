@@ -1,0 +1,79 @@
+[2026-02-02 09:05:52] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-02-02 09:05:52] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-02-02 09:05:52] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-02-02 09:05:52] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-02-02 09:05:52] ERROR: JWT verification failed: Token expired 
+[2026-02-02 09:05:52] ERROR: JWT verification failed: Token expired 
+[2026-02-02 09:06:14] INFO: Request: POST /api/auth/login 
+[2026-02-02 09:06:14] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-02-02 09:06:14] INFO: User logged in: anjalitarate894@gmail.com 
+[2026-02-02 09:06:16] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-02-02 09:06:16] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-02-02 09:06:16] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-02-02 09:06:16] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-02-02 09:06:16] INFO: getAllSubmissions for user 8fc87c80-d3ac-44ac-bb62-4a2f1a6d42df (role: student): found 2 submissions 
+[2026-02-02 09:29:58] INFO: Request: POST /api/auth/login 
+[2026-02-02 09:29:58] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-02-02 09:29:59] INFO: User logged in: anjalitarate894@gmail.com 
+[2026-02-02 09:29:59] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-02-02 09:29:59] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-02-02 09:29:59] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-02-02 09:29:59] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-02-02 09:29:59] INFO: getAllSubmissions for user 8fc87c80-d3ac-44ac-bb62-4a2f1a6d42df (role: student): found 2 submissions 
+[2026-02-02 09:30:15] INFO: Request: GET /api/files/ea819e7e-db4b-419c-9012-c58ee9950cf9 
+[2026-02-02 09:30:15] INFO: Parsed path: '/api/files/ea819e7e-db4b-419c-9012-c58ee9950cf9' from REQUEST_URI: '/api/files/ea819e7e-db4b-419c-9012-c58ee9950cf9' 
+[2026-02-02 11:58:46] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-02-02 11:58:46] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-02-02 11:58:46] ERROR: JWT verification failed: Token expired 
+[2026-02-02 11:58:54] INFO: Request: POST /api/auth/login 
+[2026-02-02 11:58:54] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-02-02 11:58:54] INFO: User logged in: rutujapatare22@gmail.com 
+[2026-02-02 11:58:55] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-02-02 11:58:55] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-02-02 11:58:55] INFO: getAllSubmissions for user 3b590f5e-ec66-4ddf-822a-fb63aa117d6c (role: student): found 2 submissions 
+[2026-02-02 11:59:15] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-02-02 11:59:15] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-02-02 11:59:21] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-02-02 11:59:21] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-02-02 11:59:21] ERROR: JWT verification failed: Token expired 
+[2026-02-02 11:59:22] INFO: Request: POST /api/auth/login 
+[2026-02-02 11:59:22] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-02-02 11:59:22] INFO: User logged in: rutujapatare22@gmail.com 
+[2026-02-02 11:59:22] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-02-02 11:59:22] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-02-02 11:59:22] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-02-02 11:59:22] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-02-02 11:59:22] INFO: getAllSubmissions for user 3b590f5e-ec66-4ddf-822a-fb63aa117d6c (role: student): found 2 submissions 
+[2026-02-02 11:59:33] INFO: Request: GET /api/files/ea819e7e-db4b-419c-9012-c58ee9950cf9 
+[2026-02-02 11:59:33] INFO: Parsed path: '/api/files/ea819e7e-db4b-419c-9012-c58ee9950cf9' from REQUEST_URI: '/api/files/ea819e7e-db4b-419c-9012-c58ee9950cf9' 
+[2026-02-02 12:59:34] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-02-02 12:59:34] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-02-02 12:59:34] ERROR: JWT verification failed: Token expired 
+[2026-02-02 13:00:07] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-02-02 13:00:07] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-02-02 13:00:07] ERROR: JWT verification failed: Token expired 
+[2026-02-02 13:00:07] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-02-02 13:00:07] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-02-02 13:00:07] ERROR: JWT verification failed: Token expired 
+[2026-02-02 13:00:07] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-02-02 13:00:07] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-02-02 13:00:07] ERROR: JWT verification failed: Token expired 
+[2026-02-02 13:02:49] INFO: Request: POST /api/auth/login 
+[2026-02-02 13:02:49] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-02-02 13:02:49] INFO: User logged in: sankeshamore1417@gmail.com 
+[2026-02-02 13:02:50] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-02-02 13:02:50] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-02-02 13:02:50] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-02-02 13:02:50] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-02-02 13:02:50] INFO: getAllSubmissions for user 4361868d-8e8f-475b-be72-082423284ee4 (role: student): found 2 submissions 
+[2026-02-02 13:02:59] INFO: Request: GET /api/files/ea819e7e-db4b-419c-9012-c58ee9950cf9 
+[2026-02-02 13:02:59] INFO: Parsed path: '/api/files/ea819e7e-db4b-419c-9012-c58ee9950cf9' from REQUEST_URI: '/api/files/ea819e7e-db4b-419c-9012-c58ee9950cf9' 
+[2026-02-02 16:41:07] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-02-02 16:41:07] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-02-02 16:41:07] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-02-02 16:41:07] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-02-02 16:41:07] ERROR: JWT verification failed: Token expired 
+[2026-02-02 16:41:07] ERROR: JWT verification failed: Token expired 
+[2026-02-02 16:41:45] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-02-02 16:41:45] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-02-02 16:41:45] ERROR: JWT verification failed: Token expired 

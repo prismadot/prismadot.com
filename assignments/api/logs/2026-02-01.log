@@ -1,0 +1,32 @@
+[2026-02-01 03:58:18] INFO: Request: POST /api/auth/login 
+[2026-02-01 03:58:18] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-02-01 03:58:18] INFO: User logged in: yenareaditya321@gmail.com 
+[2026-02-01 03:58:19] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-02-01 03:58:19] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-02-01 03:58:19] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-02-01 03:58:19] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-02-01 03:58:19] INFO: getAllSubmissions for user 5941d5cd-5f3b-41c0-828d-515465d6acdd (role: student): found 2 submissions 
+[2026-02-01 03:59:13] INFO: Request: GET /api/files/f0a0d480-5791-4fa9-b2a4-b11c4d923db5 
+[2026-02-01 03:59:13] INFO: Parsed path: '/api/files/f0a0d480-5791-4fa9-b2a4-b11c4d923db5' from REQUEST_URI: '/api/files/f0a0d480-5791-4fa9-b2a4-b11c4d923db5' 
+[2026-02-01 04:25:52] INFO: Request: POST /api/files/upload 
+[2026-02-01 04:25:52] INFO: Parsed path: '/api/files/upload' from REQUEST_URI: '/api/files/upload' 
+[2026-02-01 04:25:52] INFO: File uploaded: Assignment1.zip -> 1c1849cf-e8c4-447b-8d4e-478e285feb90.zip 
+[2026-02-01 04:25:52] INFO: Request: PUT /api/submissions/fae77094-907c-46c7-b165-27922a31c670/submit 
+[2026-02-01 04:25:52] INFO: Parsed path: '/api/submissions/fae77094-907c-46c7-b165-27922a31c670/submit' from REQUEST_URI: '/api/submissions/fae77094-907c-46c7-b165-27922a31c670/submit' 
+[2026-02-01 04:25:53] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-02-01 04:25:53] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-02-01 04:25:53] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-02-01 04:25:53] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-02-01 04:25:53] INFO: getAllSubmissions for user 5941d5cd-5f3b-41c0-828d-515465d6acdd (role: student): found 2 submissions 
+[2026-02-01 04:26:03] INFO: Request: GET /api/files/ea819e7e-db4b-419c-9012-c58ee9950cf9 
+[2026-02-01 04:26:03] INFO: Parsed path: '/api/files/ea819e7e-db4b-419c-9012-c58ee9950cf9' from REQUEST_URI: '/api/files/ea819e7e-db4b-419c-9012-c58ee9950cf9' 
+[2026-02-01 04:27:11] INFO: Request: GET /api/files/ea819e7e-db4b-419c-9012-c58ee9950cf9 
+[2026-02-01 04:27:11] INFO: Parsed path: '/api/files/ea819e7e-db4b-419c-9012-c58ee9950cf9' from REQUEST_URI: '/api/files/ea819e7e-db4b-419c-9012-c58ee9950cf9' 
+[2026-02-01 04:40:18] INFO: Request: GET /api/files/ea819e7e-db4b-419c-9012-c58ee9950cf9 
+[2026-02-01 04:40:18] INFO: Parsed path: '/api/files/ea819e7e-db4b-419c-9012-c58ee9950cf9' from REQUEST_URI: '/api/files/ea819e7e-db4b-419c-9012-c58ee9950cf9' 
+[2026-02-01 14:30:42] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-02-01 14:30:42] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-02-01 14:30:42] ERROR: JWT verification failed: Token expired 
+[2026-02-01 14:31:12] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-02-01 14:31:12] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-02-01 14:31:12] ERROR: JWT verification failed: Token expired 

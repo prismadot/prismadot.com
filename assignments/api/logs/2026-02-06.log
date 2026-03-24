@@ -1,0 +1,156 @@
+[2026-02-06 05:19:11] INFO: Request: POST /api/auth/login 
+[2026-02-06 05:19:11] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-02-06 05:19:12] INFO: User logged in: admin@prismadot.com 
+[2026-02-06 05:19:21] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-02-06 05:19:21] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-02-06 05:19:21] ERROR: JWT verification failed: Token expired 
+[2026-02-06 05:19:32] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-02-06 05:19:32] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-02-06 05:19:38] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-02-06 05:19:38] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-02-06 05:19:38] ERROR: JWT verification failed: Token expired 
+[2026-02-06 05:19:38] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-02-06 05:19:38] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-02-06 05:19:38] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-02-06 05:19:38] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-02-06 05:19:38] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 38 submissions 
+[2026-02-06 05:19:38] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-02-06 05:19:38] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-02-06 05:19:38] ERROR: JWT verification failed: Token expired 
+[2026-02-06 05:19:38] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-02-06 05:19:38] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-02-06 05:19:38] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-02-06 05:19:38] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-02-06 05:19:38] ERROR: JWT verification failed: Token expired 
+[2026-02-06 05:19:38] ERROR: JWT verification failed: Token expired 
+[2026-02-06 05:19:38] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-02-06 05:19:38] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-02-06 05:19:38] ERROR: JWT verification failed: Token expired 
+[2026-02-06 05:30:44] INFO: Request: POST /api/auth/login 
+[2026-02-06 05:30:44] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-02-06 05:30:44] INFO: User logged in: nileshpatil@prismadot.com 
+[2026-02-06 05:30:44] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-02-06 05:30:44] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-02-06 05:30:44] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-02-06 05:30:44] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-02-06 05:30:44] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-02-06 05:30:44] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-02-06 05:30:44] INFO: getAllSubmissions for user 3e06aefb-b36c-4a16-a2c5-fe94aaeefd0d (role: admin): found 38 submissions 
+[2026-02-06 05:38:50] INFO: Request: POST /api/auth/register 
+[2026-02-06 05:38:50] INFO: Parsed path: '/api/auth/register' from REQUEST_URI: '/api/auth/register' 
+[2026-02-06 05:38:50] INFO: User registered: test1@gmail.com 
+[2026-02-06 05:38:50] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-02-06 05:38:50] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-02-06 05:38:50] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-02-06 05:38:50] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-02-06 05:38:50] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-02-06 05:38:50] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-02-06 05:38:50] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 38 submissions 
+[2026-02-06 05:38:57] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-02-06 05:38:57] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-02-06 05:38:57] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 38 submissions 
+[2026-02-06 05:38:57] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-02-06 05:38:57] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-02-06 05:38:57] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-02-06 05:38:57] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-02-06 05:40:55] INFO: Request: PUT /api/submissions/d66e2038-2019-4bdd-8d7d-a02ce7329d14/status 
+[2026-02-06 05:40:55] INFO: Parsed path: '/api/submissions/d66e2038-2019-4bdd-8d7d-a02ce7329d14/status' from REQUEST_URI: '/api/submissions/d66e2038-2019-4bdd-8d7d-a02ce7329d14/status' 
+[2026-02-06 05:40:55] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-02-06 05:40:55] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-02-06 05:40:55] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-02-06 05:40:55] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-02-06 05:40:55] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-02-06 05:40:55] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-02-06 05:40:55] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 38 submissions 
+[2026-02-06 05:44:23] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-02-06 05:44:23] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-02-06 05:44:23] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-02-06 05:44:23] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-02-06 05:44:23] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-02-06 05:44:23] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-02-06 05:44:23] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 38 submissions 
+[2026-02-06 05:44:23] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-02-06 05:44:23] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-02-06 05:44:23] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-02-06 05:44:23] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-02-06 05:44:23] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-02-06 05:44:23] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-02-06 05:44:23] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 38 submissions 
+[2026-02-06 06:02:57] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-02-06 06:02:57] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-02-06 06:02:57] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-02-06 06:02:57] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-02-06 06:02:57] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-02-06 06:02:57] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-02-06 06:02:57] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 38 submissions 
+[2026-02-06 06:02:58] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-02-06 06:02:58] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-02-06 06:02:58] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-02-06 06:02:58] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-02-06 06:02:58] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 38 submissions 
+[2026-02-06 06:02:58] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-02-06 06:02:58] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-02-06 07:55:05] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-02-06 07:55:05] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-02-06 07:55:05] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-02-06 07:55:05] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-02-06 07:55:41] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-02-06 07:55:41] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-02-06 07:55:41] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 38 submissions 
+[2026-02-06 07:55:41] INFO: Request: GET /api/users?page=1&pageSize=1000 
+[2026-02-06 07:55:41] INFO: Parsed path: '/api/users' from REQUEST_URI: '/api/users?page=1&pageSize=1000' 
+[2026-02-06 07:55:41] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-02-06 07:55:41] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-02-06 07:55:42] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-02-06 07:55:42] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-02-06 07:55:42] INFO: getAllSubmissions for user 12345678-1234-1234-1234-123456789012 (role: admin): found 38 submissions 
+[2026-02-06 09:38:09] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-02-06 09:38:09] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-02-06 09:38:09] ERROR: JWT verification failed: Token expired 
+[2026-02-06 09:38:26] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-02-06 09:38:26] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-02-06 09:38:26] ERROR: JWT verification failed: Token expired 
+[2026-02-06 09:38:48] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-02-06 09:38:48] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-02-06 09:38:48] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-02-06 09:38:48] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-02-06 09:38:48] ERROR: JWT verification failed: Token expired 
+[2026-02-06 09:38:48] ERROR: JWT verification failed: Token expired 
+[2026-02-06 09:54:27] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-02-06 09:54:27] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-02-06 09:54:27] ERROR: JWT verification failed: Token expired 
+[2026-02-06 09:55:05] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-02-06 09:55:05] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-02-06 09:55:05] ERROR: JWT verification failed: Token expired 
+[2026-02-06 14:15:20] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-02-06 14:15:20] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-02-06 14:15:20] ERROR: JWT verification failed: Token expired 
+[2026-02-06 14:15:58] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-02-06 14:15:58] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-02-06 14:15:58] ERROR: JWT verification failed: Token expired 
+[2026-02-06 14:21:35] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-02-06 14:21:35] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-02-06 14:21:35] ERROR: JWT verification failed: Token expired 
+[2026-02-06 14:21:37] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-02-06 14:21:37] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-02-06 14:21:37] ERROR: JWT verification failed: Token expired 
+[2026-02-06 14:22:08] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-02-06 14:22:08] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-02-06 14:22:08] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-02-06 14:22:08] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-02-06 14:22:08] ERROR: JWT verification failed: Token expired 
+[2026-02-06 14:22:08] ERROR: JWT verification failed: Token expired 
+[2026-02-06 16:02:14] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-02-06 16:02:14] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-02-06 16:02:14] ERROR: JWT verification failed: Token expired 
+[2026-02-06 16:02:48] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-02-06 16:02:48] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-02-06 16:02:48] ERROR: JWT verification failed: Token expired 
+[2026-02-06 16:02:56] INFO: Request: POST /api/auth/login 
+[2026-02-06 16:02:56] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-02-06 16:02:56] INFO: User logged in: anjalitarate894@gmail.com 
+[2026-02-06 16:02:56] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-02-06 16:02:56] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-02-06 16:02:56] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-02-06 16:02:56] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-02-06 16:02:56] INFO: getAllSubmissions for user 8fc87c80-d3ac-44ac-bb62-4a2f1a6d42df (role: student): found 2 submissions 

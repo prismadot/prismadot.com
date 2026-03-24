@@ -1,0 +1,18 @@
+[2026-02-12 15:07:30] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-02-12 15:07:30] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-02-12 15:07:30] ERROR: JWT verification failed: Token expired 
+[2026-02-12 15:07:59] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-02-12 15:07:59] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-02-12 15:07:59] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-02-12 15:07:59] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-02-12 15:07:59] ERROR: JWT verification failed: Token expired 
+[2026-02-12 15:07:59] ERROR: JWT verification failed: Token expired 
+[2026-02-12 15:08:08] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-02-12 15:08:08] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-02-12 15:08:08] ERROR: JWT verification failed: Token expired 
+[2026-02-12 15:15:16] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-02-12 15:15:16] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-02-12 15:15:16] ERROR: JWT verification failed: Token expired 
+[2026-02-12 15:15:48] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-02-12 15:15:48] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-02-12 15:15:48] ERROR: JWT verification failed: Token expired 

@@ -1,0 +1,22 @@
+[2026-02-09 09:22:58] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-02-09 09:22:58] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-02-09 09:22:58] ERROR: JWT verification failed: Token expired 
+[2026-02-09 09:23:06] INFO: Request: POST /api/auth/login 
+[2026-02-09 09:23:06] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-02-09 09:23:06] INFO: User logged in: rutujapatare22@gmail.com 
+[2026-02-09 09:23:06] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-02-09 09:23:06] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-02-09 09:23:06] INFO: getAllSubmissions for user 3b590f5e-ec66-4ddf-822a-fb63aa117d6c (role: student): found 2 submissions 
+[2026-02-09 09:23:26] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-02-09 09:23:26] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-02-09 09:23:28] INFO: Request: POST /api/auth/login 
+[2026-02-09 09:23:28] INFO: Parsed path: '/api/auth/login' from REQUEST_URI: '/api/auth/login' 
+[2026-02-09 09:23:28] INFO: User logged in: rutujapatare22@gmail.com 
+[2026-02-09 09:23:29] INFO: Request: GET /api/submissions?page=1&pageSize=1000 
+[2026-02-09 09:23:29] INFO: Parsed path: '/api/submissions' from REQUEST_URI: '/api/submissions?page=1&pageSize=1000' 
+[2026-02-09 09:23:29] INFO: getAllSubmissions for user 3b590f5e-ec66-4ddf-822a-fb63aa117d6c (role: student): found 2 submissions 
+[2026-02-09 09:23:37] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-02-09 09:23:37] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
+[2026-02-09 09:23:37] ERROR: JWT verification failed: Token expired 
+[2026-02-09 09:23:37] INFO: Request: GET /api/assignments?page=1&pageSize=1000 
+[2026-02-09 09:23:37] INFO: Parsed path: '/api/assignments' from REQUEST_URI: '/api/assignments?page=1&pageSize=1000' 
